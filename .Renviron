@@ -1,1 +1,2 @@
 RENV_CONFIG_SYNCHRONIZED_CHECK = FALSE
+repos = https://cloud.r-project.org/
