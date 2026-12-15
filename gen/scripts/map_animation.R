@@ -109,16 +109,16 @@ crs_hawaii <- "+proj=aea +lat_1=8 +lat_2=18 +lat_0=13 +lon_0=-157 +x_0=0 +y_0=0 
 
 crs_pr <- "+proj=lcc +lat_1=18.43333333333333 +lat_2=18.03333333333333 +lat_0=17.83333333333333 +lon_0=-66.43333333333334 +x_0=200000 +y_0=200000 +ellps=GRS80 +units=m +no_defs"
 
-site <- as_tibble(sub_dt) %>% group_by(Case) %>% 
-  arrange(value) %>% 
-  group_modify(~ add_row(.x, value=as.Date(Sys.Date()))) %>% 
-  # ungroup() %>%
-  complete(value=full_seq(value, 1)) %>% 
-  #arrange(Case) %>% 
-  fill(Status:variable) %>% 
+site <- as_tibble(sub_dt) |> group_by(Case) |> 
+  arrange(value) |> 
+  group_modify(~ add_row(.x, value=as.Date(Sys.Date()))) |> 
+  # ungroup() |>
+  complete(value=full_seq(value, 1)) |> 
+  #arrange(Case) |> 
+  fill(Status:variable) |> 
   filter(!is.na(lat_jit))
 
-site %>% filter(State=="HI") %>% View()
+site |> filter(State=="HI") |> View()
 
 
 site <- st_as_sf(
@@ -128,8 +128,8 @@ site <- st_as_sf(
   agr = "constant"
 )
 
-site <- site %>% st_transform(crs_lower48)
-us_states <- as(usa, "sf") %>%
+site <- site |> st_transform(crs_lower48)
+us_states <- as(usa, "sf") |>
   st_transform(crs_lower48)# remove Puerto Rico
 
 # now remove Alaska and Hawaii for lower 48, and calculate bounding box
@@ -169,7 +169,7 @@ st_geometry(us_hawaii2) <- place_geometry(
 # cheating, as before
 st_crs(us_hawaii2) <- crs_lower48
 
-site_hi <- dplyr::filter(site, State == "HI") %>% 
+site_hi <- dplyr::filter(site, State == "HI") |> 
   st_transform(crs_hawaii) 
 st_geometry(site_hi) <-
   place_geometry(st_geometry(site_hi),
@@ -196,8 +196,8 @@ st_crs(us_pr2) <- crs_lower48
 x3 <- rbind(us_lower48, us_alaska2, us_hawaii2, us_pr2)
 site_map <- rbind(site_lower48, site_hi)
 
-stats <- site %>% ungroup() %>% 
-  group_by(value, Status) %>% summarize(n=n()) %>%
+stats <- site |> ungroup() |> 
+  group_by(value, Status) |> summarize(n=n()) |>
   select(value, Status, n)
 stats$geometry <- NULL
 
@@ -211,13 +211,13 @@ site_map <- mutate(site_map,
                      Status == "Voted Against"  ~ "\uf05e"
                    ))
 
-site_map <- site_map %>% 
+site_map <- site_map |> 
   arrange(case_when(
     Status == "Voted Against" ~ 4, 
     Status == "Voted to Unionize" ~ 3, 
     Status == "Filed" ~ 2,
     Status == "Withdrawn/Dismissed" ~ 1
-  )) %>% ungroup() %>% 
+  )) |> ungroup() |> 
   mutate(Status = ordered(Status, levels=(c("Voted to Unionize", 
                                                "Filed", "Withdrawn/Dismissed", 
                                                "Voted Against"))), 

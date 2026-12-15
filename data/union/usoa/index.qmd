@@ -341,7 +341,7 @@ if(!in_data){
 } else {
 
     if(detailed_data){
-    member_data <- member_data %>% pivot_wider(names_from = Category, values_from = value ) %>%  
+    member_data <- member_data |> pivot_wider(names_from = Category, values_from = value ) |>  
         select(-RPT_ID)
     }
 

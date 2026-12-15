@@ -30,25 +30,25 @@ dt_memb$CATEGORY <-  tolower(dt_memb$CATEGORY)
 names(clean_categories)[2:3] <- c("F_NUM", "CATEGORY")
 clean_categories$F_NUM <- as.numeric(gsub("-", "", clean_categories$F_NUM))
 
-dt_memb <- dt_memb %>% left_join(dt_out[,c("RPT_ID","YR_COVERED", "F_NUM")])  %>% 
+dt_memb <- dt_memb |> left_join(dt_out[,c("RPT_ID","YR_COVERED", "F_NUM")])  |> 
   left_join(clean_categories)
 
-all_unions <- dt_out %>% filter(F_NUM %in% dict$id) %>% pull(RPT_ID)
+all_unions <- dt_out |> filter(F_NUM %in% dict$id) |> pull(RPT_ID)
 
-dt_memb %>% filter(RPT_ID %in% all_unions & is.na(Real_Category) & YR_COVERED>2015) %>% 
+dt_memb |> filter(RPT_ID %in% all_unions & is.na(Real_Category) & YR_COVERED>2015) |> 
 write_csv(here::here("gen", "data", "membership", "new_cats.csv"))
 
 
 out <- list()
 for(ii in 1:nrow(dict)){
-  ids <- dt_out %>% filter(F_NUM == dict$id[ii]) %>% pull(RPT_ID)
+  ids <- dt_out |> filter(F_NUM == dict$id[ii]) |> pull(RPT_ID)
   
-  membs <- dt_memb %>% filter(RPT_ID %in% ids) %>% pivot_wider(id_cols = c(RPT_ID, YR_COVERED), 
+  membs <- dt_memb |> filter(RPT_ID %in% ids) |> pivot_wider(id_cols = c(RPT_ID, YR_COVERED), 
                                                                names_from = Real_Category, 
                                                                values_from = NUMBER, 
-                                                              values_fn=sum) %>% 
-    relocate(YR_COVERED, .before = RPT_ID) %>% 
-    mutate(across(everything(), ~ replace_na(.x, 0))) %>% 
+                                                              values_fn=sum) |> 
+    relocate(YR_COVERED, .before = RPT_ID) |> 
+    mutate(across(everything(), ~ replace_na(.x, 0))) |> 
     select(where(~sum(.x)>0))
   
   out[[ii]] <- membs
@@ -60,29 +60,29 @@ for(ii in 1:nrow(dict)){
 unions <- yaml::read_yaml(here::here("data", "union", "unions-template.yml"))
 
 unions <- names(unions$items)
-dict <- dict %>% mutate(International = gsub(" ", "_", International), 
+dict <- dict |> mutate(International = gsub(" ", "_", International), 
                         LM_ID = as.numeric(gsub("-", "", LM_ID)))
 
 all_member_out <- list()
 for(ii in seq_along(unions)){
   if(!unions[ii] %in% tolower(names(out))) next
   union_proper_name <- names(out)[match(unions[ii], tolower(names(out)))]
-  fnum <- filter(dict, International == union_proper_name) %>% pull(LM_ID)
+  fnum <- filter(dict, International == union_proper_name) |> pull(LM_ID)
   if(is.na(fnum)) next
   if(nrow(out[[union_proper_name]] ) != 0) {
-    all_data <- filter(dt_out, F_NUM == fnum) %>% 
-      select(YR_COVERED, MEMBERS) %>% 
-      distinct() %>% 
-      left_join(out[[union_proper_name]]) %>% 
-      pivot_longer(4:last_col(), names_to="Category") %>% 
+    all_data <- filter(dt_out, F_NUM == fnum) |> 
+      select(YR_COVERED, MEMBERS) |> 
+      distinct() |> 
+      left_join(out[[union_proper_name]]) |> 
+      pivot_longer(4:last_col(), names_to="Category") |> 
       filter(Category !="NA")
   } else {
-    all_data <- filter(dt_out, F_NUM == fnum) %>% 
+    all_data <- filter(dt_out, F_NUM == fnum) |> 
       select(YR_COVERED, MEMBERS) 
   }
   
   if(nrow(all_data) == 0 ){
-    all_data <- filter(dt_out, F_NUM == fnum) %>% 
+    all_data <- filter(dt_out, F_NUM == fnum) |> 
       select(YR_COVERED, MEMBERS) 
   }
 

@@ -1,5 +1,4 @@
 library(data.table)
-library(magrittr)
 library(stringr)
 library(anytime)
 
