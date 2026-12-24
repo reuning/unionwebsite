@@ -136,6 +136,10 @@ Excluded: All mechanics, confidential employees, managers, guards, professional 
 Excluded: All clerical employees, confidential employees, managers, guards, and professional employees and 
 supervisors as defined in the Act.",NA,41.81835,-71.424851,"Providence, RI 02902",1,"place","TIGER/Line® from the US Census Bureau","Providence","Providence County","RI","2902","US",1,41.5087702818405,-71.1041939574464,NA,NA
 "01-RC-401075","Trinity College","Region 01, Boston, Massachusetts","Open","12/11/2026","","","Hartford","CT","","","","",NA,NA,"United Federation of Special Police & Security Officers Inc.",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",25,"","","Included: All full-time and regular part-time security officers, dispatchers and sergeants performing guard duties as defined in Section 9(B)(3) of the National Labor Relations Act, working for the Employer at Trinity College Excluded: All office clerical employees, professional employees and supervisors as defined by the Act.",NA,41.791776,-72.718832,"Hartford, CT 06102",1,"place","TIGER/Line® from the US Census Bureau","Hartford","Capitol Planning Region","CT","6102","US",1,41.6959448251309,-72.5887681751787,NA,NA
+"01-RC-401284","DO & CO Boston, Inc.","Region 01, Boston, Massachusetts","Open","12/15/2026","","","Boston","MA","","","","",NA,NA,"UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION, LOCAL 1445",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",55,"","","Included: All full-time and regular part-time drivers at the Employer’s facility in Boston, Massachusetts, 
+including CDL and non-CDL drivers. 
+Excluded: Managerial employees, and guards, professional employees, and supervisors within the 
+meaning of the Act.",NA,42.354318,-71.073449,"Boston, MA 02106",1,"place","TIGER/Line® from the US Census Bureau","Boston","Suffolk County","MA","2106","US",1,42.5228122895081,-71.0684183724047,NA,NA
 "01-RC-401479","InDyne, Inc.","Region 01, Boston, Massachusetts","Open","12/16/2026","","","Bourne","MA","","","","",NA,NA,"INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS LOCAL NO 2323, AFL-CIO",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",14,"","","Included: All employees at employers location in the following job titles:
 Environmental Lead
 Information System Security Officer
@@ -159,6 +163,7 @@ Excluded: Office workers, mechanics, non CDL drivers",NA,41.666049,-72.778391,"N
 Equipment Operators, Mechanics, Truck Drivers, Welders/Maintanence.
 Excluded:
 Office, Supervisors.",NA,42.56203,-73.16288,"Cheshire, MA 01225",1,"place","TIGER/Line® from the US Census Bureau","Cheshire","Berkshire County","MA","1225","US",1,42.134097035595,-73.5127238929673,NA,NA
+"01-RC-401918","Saint Francis Hospital / Trinity Health of New England","Region 01, Boston, Massachusetts","Open","12/22/2026","","","Hartford","CT","","","","",NA,NA,"California Nurses Association/National Nurses Organizing Committee (NNOC) and Massachusetts Nurses Association (MNA)",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",950,"","","Included: All full time, part time, and per diem registered nurses who are employed by St Francis Hospital at their 114 Woodland St, Hartford, CT 06105 location. Excluded: All supervisors, managers and other employees as defined by the act.",NA,41.791776,-72.718832,"Hartford, CT 06102",1,"place","TIGER/Line® from the US Census Bureau","Hartford","Capitol Planning Region","CT","6102","US",1,41.7872072299378,-72.8329675528962,NA,NA
 "01-RD-379428","Everon, LLC","Region 01, Boston, Massachusetts","Open","01/21/2026","","","Wallingford","CT","","","","",NA,NA,"Road Sprinkler Fitters UA Local 669, a/w the United Association of Journeymen and Apprentices of the Plumbing and Pipe Fitting Industry of the United States and Canada",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",5,"","","Included: Sprinkler Fitters All & Service & Installation.",NA,41.456205,-72.811047,"Wallingford, CT 06492",1,"place","TIGER/Line® dataset from the US Census Bureau","Wallingford","South Central Connecticut Planning Region","CT","6492","US",1,41.5336530334949,-72.5074912827739,NA,NA
 "01-RD-386749","Spectrum Health Systems, Inc.","Region 01, Boston, Massachusetts","Open","05/11/2026","","","Westborough","MA","","","","",NA,NA,"AFSCME, Council 93, Local 1877, AFL-CIO",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",50,"","","All full-time, regular part-time and pre diem Registered Nurses and Licensed Practical Nurses employed by the Employer at the Westborough, MA inpatient facility; but excluding all directors of nursing, Charge Nurses, out-patient Registered Nurses and out-patient Licensed Practical Nurses, office clerical employees, managers, staff and supervisors.",NA,42.364807,-71.896868,"Westborough, MA 01580",1,"place","TIGER/Line® dataset from the US Census Bureau","Westborough","Worcester County","MA","1580","US",1,42.5150794387683,-71.4533575721618,NA,NA
 "01-RD-389594","Rhode Island CVS Pharmacy, LLC","Region 01, Boston, Massachusetts","Open","06/26/2026","","","Middletown","RI","","","","",NA,NA,"International Association of Machinists and Aerospace Workers, AFL-CIO",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",12,"","","Included: All full-time and regular part-time Pharmacy Technicians, Lead Technicians, and
@@ -396,15 +401,6 @@ the Act.
 "02-RC-398821","CitySquash","Region 02, New York, New York","Open","11/05/2026","","","Bronx","NY","","","","",NA,NA,"CitySquash Staff Union",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",7,"","","Included: full-time, student-facing staff reporting to Program Directors (Assistant Directors of Squash, Directors of Academics, Directors of Placement and College Access) Excluded: part-time, seasonal, non-student-facing staff and supervisors (executive director, program directors, finance and development departments, chaperones, interns, all seasonal and temporary workers)
 
 ",NA,40.819329,-73.920355,"Bronx, NY 10451",1,"place","TIGER/Line® from the US Census Bureau","Bronx","Bronx County","NY","10451","US",1,40.4421910249312,-74.3587471099361,NA,NA
-"02-RC-399165","Arlo Midtown and Proper Hospitality Solutions, LLC, Joint Employers","Region 02, New York, New York","Open","11/13/2026","","","New York","NY","","","","",NA,NA,"Hotel and Gaming Trades Council, AFL-CIO",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",52,"","","Included:
- 
-All full time and regular part time Housekeeping employees, including, but not limited to, AM Room Attendants, PM Room Attendants, Lobby Attendants, House persons and
- 
-Excluded:
-Supervisors (Floor Supervisors).
-All other employees, including supervisors and guards as defined by the Act
- 
-",NA,40.750422,-73.996328,"New York, NY 10001",1,"place","TIGER/Line® from the US Census Bureau","New York","New York County","NY","10001","US",1,41.0613621692636,-73.6729912695217,NA,NA
 "02-RC-399405","Off-Broadway Goes Wrong LP","Region 02, New York, New York","Open","11/13/2026","","","New York","NY","","","","",NA,NA,"International Alliance of Theatrical Stage Employees, Moving Picture Technicians, Artists and Allied Crafts of the United States, Its Territories and Canada, AFL-CIO, CLC",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",26,"","","Included--All full-time, regular part-time, and on-call production crew member 
 employees employed in connection with the theatrical production known as “The Play That Goes Wrong” at the New World Stages, 340 W 50th St, New York, NY 10019.
  
@@ -940,6 +936,19 @@ Excluded: All other employees, including professional employees, office clerical
 "03-RC-399749","Mercy Flight EMS","Region 03, Buffalo, New York","Open","11/20/2026","","","Buffalo","NY","","","","",NA,NA,"International Brotherhood of Teamsters Local 449",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",195,"","","Included:  Full-time regular part-time, and regular per diem ground and flight EMS employees
 
 Excluded:  communication specialists, coordinators, office, clerical, supervisory, all others",NA,42.89606,-78.886424,"Buffalo, NY 14201",1,"place","TIGER/Line® from the US Census Bureau","Buffalo","Erie County","NY","14201","US",1,43.0207147440533,-78.8801790150789,NA,NA
+"03-RC-401314","Montshire Museum of Science, Inc.","Region 03, Buffalo, New York","Open","12/14/2026","","","Norwich","VT","","","","",NA,NA,"American Federation of State, County and Municipal Employees, Council 93, AFL-CIO",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",13,"","","List of Positions To Be Included In Bargaining Unit:
+•  PR Manager (1x);
+•  Lead Visitor Services Associate (1x);
+•  Administrative Coordinator (1x);
+•  Museum Store Manager (1x);
+•  Visitor Services Associate (2x);
+•  Visitor Services Associate / Event Coordinator (1x);
+•  Climate and Environmental Education Program Manager (1x);
+•  Science Educator & Lead Explainer (1x);
+•  Exhibit Technician (1x);
+•  Advancement & Membership Coordinator (1x);
+•  Facilities Technician (1x);
+•  Facilities Project Manager (1x)",NA,43.717918,-72.3612,"Norwich, VT 05055",1,"place","TIGER/Line® from the US Census Bureau","Norwich","Windsor County","VT","5055","US",1,43.8316494515654,-72.4623813969817,NA,NA
 "03-RD-317482","Starbucks Corporation","Region 03, Buffalo, New York","Open","05/08/2023","","","Rochester","NY","","","","",NA,NA,"Workers United",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",24,"","","Included:  Barista, shift supervisor
 
 Excluded:  assistant store manager, store manager",NA,43.156612,-77.604023,"Rochester, NY 14604",1,"place","TIGER/Line® dataset from the US Census Bureau","Rochester","Monroe County","NY","14604","US",1,43.4551913529078,-77.3630563546977,NA,NA
@@ -1015,6 +1024,9 @@ other employees who perform related production, technical, stagecraft, and event
 
 Excluded: All other employees, including guards, managerial employees, confidential 
 employees, clerical employees, and supervisors, as defined by the Act.",NA,39.998811,-75.30793,"Ardmore, PA 19003",1,"place","TIGER/Line® from the US Census Bureau","Ardmore","Delaware County","PA","19003","US",1,40.0880097758223,-75.4329797372821,NA,NA
+"04-RC-401859","EMD Electronics","Region 04, Philadelphia, Pennsylvania","Open","12/22/2026","","","Tamaqua","PA","","","","",NA,NA,"International Brotherhood of Teamsters, Local Union No. 401",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",120,"","","INCLUDED: All full-time and part-time production, maintenance, and utility employees @ facility.
+
+EXCLUDED: All office, clerical, professional, guards and supervisors.",NA,40.79849,-75.937836,"Tamaqua, PA 18252",1,"place","TIGER/Line® from the US Census Bureau","Tamaqua","Schuylkill County","PA","18252","US",1,40.7258773022757,-75.4665881758582,NA,NA
 "04-RD-371228","Meritus Solutions Group","Region 04, Philadelphia, Pennsylvania","Open","08/13/2025","","","Plains","PA","","","","",NA,NA,"UGSOA Local #267 a/w United Government Security Officers of America",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",48,"","","Included: All uniformed Security Officers.
 
 Excluded: Project Manager, Assistant Site Manager, and All other Persons.",NA,41.275359,-75.850196,"Plains, PA 18705",1,"place","TIGER/Line® dataset from the US Census Bureau","Plains","Luzerne County","PA","18705","US",1,41.4940255134504,-75.8657901215344,NA,NA
@@ -1193,22 +1205,6 @@ Specialists, and Store Associates Rx employed by the Employer at its facility lo
 Excluded: All other employees, Staff Pharmacists, Pharmacy Manager, office clerical
 employees, guards, confidential employees, managerial employees, and supervisors as
 defined in the Act.",NA,40.20148,-77.18887,"Carlisle, PA 17013",1,"place","TIGER/Line® from the US Census Bureau","Carlisle","Cumberland County","PA","17013","US",1,40.0206760440017,-77.6006466772397,NA,NA
-"05-RC-384563","Didlake, Inc.","Region 05, Baltimore, Maryland","Open","04/09/2026","","","Portsmouth","VA","A","Single Labor Organization","Initial","12/15/2026",95,NA,"Public Service Employee Local Union 572",67,"",NA,"",NA,2,69,"",5,"","Public Service Employee Local Union 572, affiliated with Laborers’ International Union of North America","Included: All full-time and regular part-time Janitors, Lead Worker - Janitors, Team Leader - Janitors, and Floor Machine Operators who are deemed disabled under the Ability One program pursuant to the Javits-Wagner-O'Day (JWOD) Act and employed by the Employer at the Norfolk Naval Shipyard in Portsmouth, Virginia.
-
-Excluded: All other employees, non-disabled employees, office clerical employees, salespersons, professional employees, managerial employees, guards and supervisors as defined in the Act.
-","","","",40,"","Public Service Employee Local Union 572, affiliated with Laborers’ International Union of North America","Included:
-All Janitors, Lead Janitors, Team Lead Janitors, and Floor Equipment Operators deemed disabled
-under the Ability One program pursuant to the Javits-Wagner-O'Day (JWOD) Act
-
-Excluded:
-All nondisabled employees, supervisors, guards, office employees, salespersons, and managers.",95,36.811498,-76.367715,"Portsmouth, VA 23701",1,"place","TIGER/Line® dataset from the US Census Bureau","Portsmouth","Portsmouth City","VA","23701","US",1,36.7469748584017,-75.8873604830002,NA,NA
-"05-RC-386204","Didlake, Inc.","Region 05, Baltimore, Maryland","Open","05/01/2026","","","Virginia Beach","VA","A","Single Labor Organization","Initial","12/15/2026",86,1,"Public Service Employee Local Union 572",41,"",NA,"",NA,2,43,"",10,"","Public Service Employee Local Union 572, affiliated with Laborers’ International Union of North America","Included: All full-time and regular part-time Janitors, Lead Worker - Janitors, Team Leader - Janitors, and Floor Machine Operators who are deemed disabled under the Ability One program pursuant to the Javits-Wagner-O'Day (JWOD) Act and employed by the Employer at the Naval Air Station Oceana and Dam Neck Annex in Virginia Beach, Virginia.  
-
-Excluded: All other employees, non-disabled employees, office clerical employees, salespersons, professional employees, managerial employees, guards and supervisors as defined in the Act.
-
-","","","",96,"","Public Service Employee Local Union 572, affiliated with Laborers’ International Union of North America","Included: All Janitors, Lead Janitors, Team Lead Janitors, and Floor Equipment Operators deemed disabled under the Ability One program pursuant to the Javits-Wagner-O'Day (JWOD) Act.
-
-Excluded: All nondisabled employees, supervisors, guards, office employees, salespersons, and managers.",86,36.844004,-76.12036,"Virginia Beach, VA 23450",1,"place","TIGER/Line® dataset from the US Census Bureau","Virginia Beach","Virginia Beach City","VA","23450","US",1,36.6752461445735,-76.0541885881095,NA,NA
 "05-RC-389613","Vision Quest Solutions, Inc.","Region 05, Baltimore, Maryland","Open","06/26/2026","","","Washington","DC","","","","",NA,NA,"International Union Security Police and Fire Professionals of America (SPFPA)",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",90,"","","Included:
 All employees performing guard duties as defined in Section 9(b)(3) of the National Labor Relations Act, employed by Vision Quest Solutions Inc. @ 1400 Independence Avenue, SW, Washington DC, 20250
 
@@ -1268,17 +1264,11 @@ Act.",NA,38.911936,-77.016719,"Washington, DC 20001",1,"place","TIGER/Line® fro
 "05-RC-394561","Franklin Square Hospital Center, Inc. d/b/a MedStar Franklin Square Medical Center","Region 05, Baltimore, Maryland","Open","09/10/2026","","","Baltimore","MD","A","Single Labor Organization","Initial","10/15/2026",883,2,"National Nurses Organizing Committee/National Nurses United",394,"",NA,"",NA,397,791,"",4,"Y","","All full-time, regular part-time, and per diem registered nurses in the following classifications performing bedside nursing duties: Clinical Nurse Float Per Diem A GF, Clinical Nurse Float Per Diem B GF, Clinical Nurse Float Per Diem C GF, Clinical Nurse Unit Based PD A GF, Clinical Nurse Unit Based PD B GF, Clinical Nurse Unit Based Per Diem, Clinical Nurse Coord PAT [Pre-Anesthesia Testing], Clinical Nurse Float GF, Clinical Nurse Float Pool, Clinical Nurse I, Clinical Nurse II, Clinical Nurse III, Clinical Nurse IV, Clinical Nurse OR Perm Call, Lactation Consultants, RN Inpatient Case Managers serving Franklin Square patients, RN Utilization Review, and RN WOCN/ET, who are employed by the Employer at its acute-care hospital located at 9000 Franklin Square Dr., Baltimore, MD, but excluding  all other employees, physicians, professional employees, technical employees, service and maintenance employees, business office clerical employees, skilled maintenance employees, RNs who work in outpatient clinics that are housed within the acute-care hospital facility located at 9000 Franklin Square Dr., Advanced Practice Providers (including but not limited to Nurse Midwives, Nurse Practitioners, and CRNAs), Cardiology Nurse Program Coordinator, Case Managers, Childbirth Educators, Clinical Informatics Nurse Specialist, Clinical Research Nurse Coordinator I, Clinical Research Nurse Coordinator III, Clinical Nurse II Ambulatory Infusion, Clinical Nurse II Ambulatory Wound, Clinical Nurse II Ambulatory, CTO Lead Care Mgr RN, Education Specialist, Magnet Coordinator, Nursing Coordinator Bloodless Medicine, Nursing Professional Dev Spec, Nurse Residency Coordinator/NPD Spec, Project Coord Patient Care, RN Case Manager Occupational Health, RN First Assistants, RN Inpatient Case Managers reporting through other entities, RN Project Mgr Pop & Comm Health, RN Psychiatric Transfer Coordinator, RN Stroke Coordinator, RN Utilization Review Team Lead, Remote/telehealth nurses regardless of classification, Transplant nurses, Nurse administrators, managerial employees, confidential employees, guards, and supervisors as defined by the Act.","","","",900,"","","Included: All full-time, regular part-time, and per diem Registered Nurses (RNs), employed by the Employer at its acute care health facility located at 9000 Franklin Square Drive, Baltimore, MD 21237.
 
 Excluded: All other employees, including RNs employed by registries or other agencies providing outside labor to the Employer, Advanced Practice RNs, office clerical employees, nurse administrators, managerial employees, confidential employees, guards, and supervisors within the meaning of the Act.",883,39.296536,-76.623489,"Baltimore, MD 21201",1,"place","TIGER/Line® from the US Census Bureau","Baltimore","Baltimore City","MD","21201","US",1,39.4774345541575,-76.4687040544617,NA,NA
-"05-RC-396919","Amazon Data Services Inc.","Region 05, Baltimore, Maryland","Open","10/13/2026","","","Fort Belvoir","VA","A","Single Labor Organization","Initial","12/15/2026",69,NA,"International Union of Operating Engineers, Local 99",15,"",NA,"",NA,45,60,"",NA,"","","All full-time and regular part-time engineering operations technicians and chief engineers employed by the Employer at the data center facilities 50, 51, 54, 60 and 64; but excluding all managerial employees, professional employees, clerical employees, guards, and supervisors as defined in the Act.","","","",38,"","","Included: All full-time and regular part-time employees employed by the employer and engaged in facilities maintenance at cleared data-centers 50 ,51,and 54, currently located in Elkwood, Warrenton, and Fort Belvoir, Virginia, respectively, including all OST employees, all EOT employees, all Chief Engineers, and all other skilled maintenance employees employed by the employer.
-
-Excluded: All managerial employees, professional employees, clerical employees, guards and supervisors as defined by the act.",69,38.714562,-77.167886,"Fort Belvoir, VA 22060",1,"place","TIGER/Line® from the US Census Bureau","Fort Belvoir","Fairfax County","VA","22060","US",1,38.8909855657174,-77.4532871931922,NA,NA
 "05-RC-398085","Dolgencorp, LLC","Region 05, Baltimore, Maryland","Open","10/29/2026","","","Westminster","MD","A","Single Labor Organization","Initial","11/20/2026",6,NA,"Truck Drivers, Helpers, Taxicab Drivers, Garage Employees and Airport Employees Local Union No. 355 a/w International Brotherhood of Teamsters",3,"",NA,"",NA,2,5,"",NA,"","Truck Drivers, Helpers, Taxicab Drivers, Garage Employees and Airport Employees Local Union No. 355 a/w International Brotherhood of Teamsters","All full-time and regular part-time team members, lead team members, and assistant team leaders employed by the Employer at its facility currently located at 400 Englar Road, Westminster, Maryland; but excluding all other employees, professional employees, office clerical employees, confidential employees, temporary employees, managerial employees, guards and supervisors as defined in the Act.","","","",4,"","Truck Drivers, Helpers, Taxicab Drivers, Garage Employees and Airport Employees Local Union No. 355 a/w International Brotherhood of Teamsters","Included:  All full-time and regular part-time Team Members and Lead Team Members employed by the Employer at its Popshelf store currently located at 400 Englar
 Road, Westminster, Maryland 21157.
 
 Excluded:  All other employees, office clerical employees, managerial employees, guards, and supervisors as defined in the Act (including the Store Team Leader)
 ",6,39.564201,-76.980701,"Westminster, MD 21157",1,"place","TIGER/Line® from the US Census Bureau","Westminster","Carroll County","MD","21157","US",1,39.6333747085581,-76.5484639145794,NA,NA
-"05-RC-399054","RIDD Pest Control of Virginia Beach, LLC","Region 05, Baltimore, Maryland","Open","11/12/2026","","","Virginia Beach","VA","A","Single Labor Organization","Initial","12/15/2026",13,NA,"Teamsters, Chauffeurs, Warehousemen, Helpers, Miscellaneous, Brewery and Soft Drink Workers, Norfolk, Newport News, Portsmouth and Suffolk and Surrounding Territory, Virginia a/w International Brotherhood of Teamsters",6,"",NA,"",NA,2,8,"",NA,"","Teamsters, Chauffeurs, Warehousemen, Helpers, Miscellaneous, Brewery and Soft Drink Workers, Norfolk, Newport News, Portsmouth and Suffolk and Surrounding Territory, Virginia a/w International Brotherhood of Teamsters","All full-time and regular part-time pest control technicians but excluding all managerial employees, office clerical employees, professional employees, guards, and supervisors as defined by the Act.","","","",12,"","Teamsters, Chauffeurs, Warehousemen, Helpers, Miscellaneous, Brewery and Soft Drink Workers, Norfolk, Newport News, Portsmouth and Suffolk and Surrounding Territory, Virginia a/w International Brotherhood of Teamsters","Included: Pest Control Technicians.
-
-Excluded: All others and statutory exclusions.",13,36.844004,-76.12036,"Virginia Beach, VA 23450",1,"place","TIGER/Line® from the US Census Bureau","Virginia Beach","Virginia Beach City","VA","23450","US",1,36.6127537516163,-76.4519829330376,NA,NA
 "05-RC-399264","Johnson Controls, Inc.","Region 05, Baltimore, Maryland","Open","11/16/2026","","","Norfolk","VA","A","Single Labor Organization","Initial","12/17/2026",9,NA,"Local Union 110 of the United Association of Journeymen and Apprentices of the Plumbing and Pipefitting Industry of the United States and Canada, AFL-CIO",1,"",NA,"",NA,6,7,"",NA,"","","All full-time and regular part-time service controls technicians, senior service controls technicians, and controls technical team leads employed by the Employer out of its office currently located at 3750 Progress Road, Norfolk, Virginia, 23502; but excluding all other employees, guards, office clericals, professionals, confidential employees, managerial employees, and supervisors as defined by the Act.","","","",10,"","","Included: 
 
 All full time and regular part time controls technicians, senior controls technicians, and technical team leads employed by the
@@ -1573,9 +1563,6 @@ Excluded: office clerical employees, guards, supervisors as define the Act, and 
 "07-RC-401118","Laurels of Coldwater","Region 07, Detroit, Michigan","Open","12/10/2026","","","Coldwater","MI","","","","",NA,NA,"Local 406, International Brotherhood of Teamsters (IBT)",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",77,"","","Included: RN's, CNA's and LPN's
 
 Excluded: Supervisors and Guards as defined by the Act",NA,41.905358,-85.058716,"Coldwater, MI 49036",1,"place","TIGER/Line® from the US Census Bureau","Coldwater","Branch County","MI","49036","US",1,41.5756884108232,-84.6332236315943,NA,NA
-"07-RC-401406","Midwest Education Transportation  Service","Region 07, Detroit, Michigan","Open","12/11/2026","","","Monroe","MI","","","","",NA,NA,"Local 283, International Brotherhood of Teamsters (IBT)",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",51,"","","Included: Drivers and Monitors 
-
-Excluded: all management,clerical staff and supervisory",NA,41.907196,-83.472457,"Monroe, MI 48161",1,"place","TIGER/Line® from the US Census Bureau","Monroe","Monroe County","MI","48161","US",1,41.559922628352,-83.9118900149517,NA,NA
 "07-RC-401536","X-Cel Industries Inc. (Flex N Gate)","Region 07, Detroit, Michigan","Open","12/11/2026","","","Southfield","MI","","","","",NA,NA,"International Union, United Automobile, Aerospace and Agricultural Implement Workers of America (UAW), AFL-CIO",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",100,"","","Included: All Full-Time and Part-Time Paint/Lab/Maintenance & Quality Techs, Operators, Controllers,
 Finessers, General Labor, Loaders/Unloaders, Hi-Lo Drivers, Assemblers and Production
 Employees employed by X-Cel Industries lnc., (Flex N Gate) at 21121 Telegraph Road, Southfield,
@@ -1765,6 +1752,10 @@ Excluded:   All office clerical employees, professional employees, confidential 
 
 Excluded: All office clerical employees, confidential employees, guards and supervisors as defined by the Act, and all other employees.
 ",NA,41.6929,-83.727737,"Sylvania, OH 43560",1,"place","TIGER/Line® from the US Census Bureau","Sylvania","Lucas County","OH","43560","US",1,42.1179311343931,-83.7561789241361,NA,NA
+"08-RC-401890","Pearlview SNF Opco LLC d/b/a Homestead","Region 08, Cleveland, Ohio","Open","12/21/2026","","","Brunswick","OH","","","","",NA,NA,"Service Employees International Union",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",7,"","","Included:  All Fulltime, Part-time, and PRN LPN's employed by the Employer at its 4426 Homestead Dr., Brunswick, Ohio, facility.
+
+Excluded: All other employees, office clerical employees, guards and supervisors as defined in the Act.
+",NA,41.23811,-81.8418,"Brunswick, OH 44212",1,"place","TIGER/Line® from the US Census Bureau","Brunswick","Medina County","OH","44212","US",1,41.324940496788,-81.9059844286583,NA,NA
 "08-RD-323957","Starbucks Corporation","Region 08, Cleveland, Ohio","Open","08/17/2023","","","Cleveland","OH","","","","",NA,NA,"Chicago and Midwest Regional Joint Board, Workers United/Service Employees International Union",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",17,"","","Included: All full-time and regular part-time Baristas and Shift Supervisors employed by the Employer at its Store 
 I0208 located at 11302 Euclid Avenue, Cleveland, Ohio. Excluded: All Store Managers, Assistant Store Managers, office clerical employees and guards, and professional employees and supervisors, as defined in the Act.",NA,41.489381,-81.667486,"Cleveland, OH 44101",1,"place","TIGER/Line® dataset from the US Census Bureau","Cleveland","Cuyahoga County","OH","44101","US",1,41.6913203760711,-81.9637962457579,NA,NA
 "08-RD-341121","Andover Village Retirement Community, Ltd.","Region 08, Cleveland, Ohio","Open","04/29/2024","","","Andover","OH","A","Single Labor Organization","Initial","06/06/2024",54,NA,"United Steel, Paper and Forestry, Rubber, Manufacturing, Energy, Allied Industrial and Service Workers International Union",12,"",NA,"",NA,30,42,"",NA,"","","All full-time and regular part-time service and maintenance employees employed  by the Employer at its Andover, Ohio facility, including nurses aides, orderlies, kitchen employees, maintenance employees, restorative aides and activities aides, but excluding all vocational students, receptionists, social services employees, bookkeepers, technical employees, confidential employees, office clerical employees, registered nurses, licensed practical nurses, activities director, and all other professional employees, guards and supervisors as defined in the National Labor Relations Act.","","","",49,"","","Included: Nurses aides, orderlies, kitchen employees, maintenance employees, restorative aides, and activities aides employed by the Employer at its Andover, Ohio facility.
@@ -1954,10 +1945,14 @@ Excluded: Asst. Store Mgrs., Store Mgrs., office clericals, guards and superviso
 "10-RC-377842","Starbucks Corporation","Region 10, Atlanta, Georgia","Open","12/23/2025","","","Greenville","SC","","","","",NA,NA,"Workers United a/w SEIU",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",15,"","","Included:  All full-time and regular part-time baristas and shift supervisors 
 
 Excluded:  Asst.Store Mgers,Store Mgers.,office clericals,guards and supervisors as def. by Act",NA,34.848567,-82.402871,"Greenville, SC 29601",1,"place","TIGER/Line® dataset from the US Census Bureau","Greenville","Greenville County","SC","29601","US",1,34.7615600599593,-82.711931695814,NA,NA
-"10-RC-399457","Starbucks Corporation","Region 10, Atlanta, Georgia","Open","11/17/2026","","","Fort Oglethorpe","GA","","","","",NA,NA,"Workers United a/w SEIU",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",18,"","","Included: All full-time and regular part-time baristas and shift supervisors.
+"10-RC-399457","Starbucks Corporation","Region 10, Atlanta, Georgia","Open","11/17/2026","","","Fort Oglethorpe","GA","A","Single Labor Organization","Initial","12/22/2026",20,NA,"Workers United a/w SEIU",13,"",NA,"",NA,4,17,"",NA,"","Workers United a/w SEIU","Included: All full-time and regular part-time baristas and shift supervisors employed at
+the coffeehouse located at 3008 Battlefield Parkway, Fort Oglethorpe, Georgia.
+
+Excluded: All store managers, assistant store managers, office clericals, guards, and
+supervisors as defined by the Act.","","","",18,"","Workers United a/w SEIU","Included: All full-time and regular part-time baristas and shift supervisors.
 
 
-Excluded: Store Mgrs..,Ass't Store Mgrs., office clericals, guards and supervisors as defined by the Act.",NA,34.94896,-85.2569,"Fort Oglethorpe, GA 30742",1,"place","TIGER/Line® from the US Census Bureau","Fort Oglethorpe","Catoosa County","GA","30742","US",1,34.9649165901849,-85.4486966976762,NA,NA
+Excluded: Store Mgrs..,Ass't Store Mgrs., office clericals, guards and supervisors as defined by the Act.",20,34.94896,-85.2569,"Fort Oglethorpe, GA 30742",1,"place","TIGER/Line® from the US Census Bureau","Fort Oglethorpe","Catoosa County","GA","30742","US",1,34.9649165901849,-85.4486966976762,NA,NA
 "10-RC-400011","Student Transportation of America, Inc.","Region 10, Atlanta, Georgia","Open","11/25/2026","","","Garner","NC","A","Single Labor Organization","Initial","12/16/2026",97,NA,"Teamsters Local 391 affiliated with The International Brotherhood of Teamsters",84,"",NA,"",NA,1,85,"",1,"","Teamsters Local 391 affiliated with The International Brotherhood of Teamsters","Included: All full-time and regular part-time bus and van drivers employed by the Employer at its facility located at 3733 Conquest Drive in Garner, North Carolina.  
 
 Excluded: All other employees, dispatchers, mechanics, office clerical employees, confidential employees, professional employees, managers, guards, and supervisors as defined in the Act.
@@ -2033,11 +2028,6 @@ Excluded:  All other employees.",NA,26.021239,-80.340396,"Pembroke Pines, FL 330
 "12-RC-395874","Universal Protection Service, LLC d/b/a Allied Universal Security Services","Region 12, Tampa, Florida","Open","09/28/2026","","","Tampa","FL","","","","",NA,NA,"International Union, Security, Police and Fire Professionals of America (SPFPA)",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",80,"","","Included: All employee performing guard duties as defined in section 9(b)(3) of the national labor relations act, employed Allied Universal @Port Tampa Bay Cruise, Terminal 2,3, & 6. 
 
 Excluded: All office clerical employees, professional employees and supervisor as defined in the act.",NA,27.996097,-82.582035,"Tampa, FL 33601",1,"place","TIGER/Line® from the US Census Bureau","Tampa","Hillsborough County","FL","33601","US",1,27.5927682688096,-82.7819531101564,NA,NA
-"12-RC-396599","Museo de Arte Contemporáneo de Puerto Rico, Inc.","Region 12, Tampa, Florida","Open","10/07/2026","","","San Juan","PR","A","Single Labor Organization","Initial","11/06/2026",27,NA,"United Steel, Paper and Forestry, Rubber, Manufacturing, Energy, Allied Industrial and Service Workers International Union, AFL-CIO CLC",13,"",NA,"",NA,10,23,"",4,"","United Steel, Paper and Forestry, Rubber, Manufacturing, Energy, Allied Industrial and Service Workers International, AFL-CIO, CLC","Included: All full-time and regular part-time employees, including production coordinators and creators, educational program coordinators, program coordinator museum/school liasons, coordinators, archivists,  registration employees, preparers, information technology officers, communications and public relations coordinators, marketing coordinators, graphic designers, store clerks, development associates, gallery attendants, facilities associates, front desk receptionists and gardeners who are employed by the Employer at its museum facility in San Juan, Puerto Rico.
-
-Excluded: All guards and supervisors as defined in the National Labor Relations Act.","","","",30,"","United Steel, Paper and Forestry, Rubber, Manufacturing, Energy, Allied Industrial and Service Workers International, AFL-CIO, CLC","Included: All full-time and part-time employees employed by the Employer in the titles of Production Coordinator and Creator, Educational Program Coordinator, Program Coordinator Enlace Museo/Escuela, Coordinator, Archivist, Registrar, Preparator, Information Technology Officer, Communications and Public Relations Coordinator, Marketing Coordinator, Graphic Designer, Store Clerk, Development Associate, Gallery Attendant, Facilities Associate, and Front Desk Receptionist 
-
-Excluded: Supervisors as defined in the National Labor Relations Act.",27,18.465299,-66.116666,"San Juan, PR 00901",1,"place","TIGER/Line® from the US Census Bureau","San Juan","San Juan Municipio","PR","901","US",1,18.9617764861,-66.4674786349188,NA,NA
 "12-RC-398368","Building Preservation Material Technologies Inc","Region 12, Tampa, Florida","Open","11/02/2026","","","San Juan","PR","A","Single Labor Organization","Initial","12/02/2026",39,NA,"Laborers' International Union of North America, Local 55, AFL-CIO, CLC",5,"",NA,"",NA,30,35,"",NA,"","","INCLUDED: All full-time and regular part-time bricklayers, bricklayer helpers, masons, mason helpers, foremen, and laborers employed by the Employer at all of its projects, jobsites, and locations within Puerto Rico. 
 
 EXCLUDED: All other employees, office clerical employees, administrative employees, professional employees, guards, and supervisors as defined by the National Labor Relations Act.","","","",30,"","","Included: All full-time and regular part-time bricklayers, bricklayer helpers, and other construction employees employed by the Employer at any project, jobsite, or location within Puerto Rico.
@@ -2185,32 +2175,6 @@ outside labor to the Employer, Advanced Practice RNs, office clerical employees,
 
 Excluded:  All office clerical employees, guards, professional employees, and supervisors, as defined
 by the Act.",10,41.88531,-87.62213,"Chicago, IL 60601",1,"place","TIGER/Line® from the US Census Bureau","Chicago","Cook County","IL","60601","US",1,41.4703258079993,-87.825634340956,NA,NA
-"13-RC-397235","Illinois Central School Bus, LLC","Region 13, Chicago, Illinois","Open","10/16/2026","","","Blue Island","IL","A","Single Labor Organization","Initial","11/19/2026",204,NA,"Teamsters Local 777",86,"",NA,"",NA,77,163,"",9,"Y","","Included: All full-time and regular part-time Bus Drivers and Monitors employed by the Employer at its facility currently located at 2739 W. 139th Street, Blue Island, IL. 
-
-Excluded: All other employees, including dispatchers, mechanics/technicians, office clerical employees, confidential employees, professional employees, managerial employees, guards and supervisors as defined by the Act. 
-","","","",300,"","","Included: All full-time and regular part-time drivers and monitors/aides.
-
-Excluded: All dispatchers, mechanics/technicians, officer clerical employees, confidential employees, professional employees, managerial employees, guards and supervisors as defined by the Act.",204,41.65726,-87.68005,"Blue Island, IL 60406",1,"place","TIGER/Line® from the US Census Bureau","Blue Island","Cook County","IL","60406","US",1,42.0925201012215,-87.9016085864615,NA,NA
-"13-RC-397738","Chicago Horticultural Society d/b/a Chicago Botanic Garden","Region 13, Chicago, Illinois","Open","10/23/2026","","","Glencoe","IL","C","Single Labor Organization","Initial","12/15/2026",32,NA,"Chicago and Midwest Regional Joint Board, Workers United, a/w SEIU",22,"",NA,"",NA,1,23,"",3,"","Chicago and Midwest Regional Joint Board, Workers United, a/w SEIU","VOTING GROUP UNIT A - PROFESSIONAL EMPLOYEES
-
-Included: All full-time, regular part-time, and seasonal Research Coordinators, Research Post Docs, Project and Lab Managers, Seed Bank Assistant Managers, Program Manager (Research Opportunities for Undergraduates), Research Scientists, Managers Science Writing, Program Assistants, Ecologists, Postdoctoral Research Associate, Research Assistants, and Plants of Concern Coordinators employed by the Employer at or out of its facility currently located at 1000 Lake Cook Road, Glencoe, IL. 
-
-Excluded: All non-professional employees, office clerical employees, confidential employees, managerial employees, guards and supervisors as defined by the Act. 
-
-VOTING GROUP UNIT B - NON-PROFESSIONAL EMPLOYEES
-
-Included: All full-time, regular part-time, and seasonal Ecological Restoration Technicians, Lead Ecological Restoration Technicians, Aquatic Plant Harvesters, and Conservation Research Coordinators employed by the Employer at or out of its facility currently located at 1000 Lake Cook Road, Glencoe, IL. 
-
-Excluded: All professional employees, office clerical employees, confidential employees, managerial employees, guards and supervisors as defined by the Act. 
-
-
-UNIT C
-
-Included: All full-time, regular part-time, and seasonal Research Coordinators, Research Post Docs, Project and Lab Managers, Seed Bank Assistant Managers, Program Manager (Research Opportunities for Undergraduates), Research Scientists, Managers Science Writing, Program Assistants, Ecologists, Postdoctoral Research Associate, Research Assistants, Plants of Concern Coordinators, Ecological Restoration Technicians, Lead Ecological Restoration Technicians, Aquatic Plant Harvesters, and Conservation Research Coordinators employed by the Employer at or out of its facility currently located at 1000 Lake Cook Road, Glencoe, IL.
-
-Excluded: All office clerical employees, confidential employees, managerial employees, guards and supervisors as defined by the Act. 
-","","","",19,"","Chicago and Midwest Regional Joint Board, Workers United, a/w SEIU","Included:  All full-time, regular part-time, and seasonal employees employed by the Chicago Horticultural Society d/b/a Chicago Botanic Gardens in the Science Department (Negaunee Institute) at its facility currently located at 1000 Lake Cook Rd, Glencoe, Illinois, including Program Manager (Research Opportunities for Undergraduates), Senior Manager Conservation Impact, Manager Science Writing, Seed Bank Manager, Seed Bank Assistant Manager, Pollen Bank Manager, Conservation Scientist Assistant (Natural Areas Ecology), Project & Lab Manager, Research Coordinator, Research Scientist, Postdoctoral Research Associate, Research Post-Doc, Plants of Concern Program Assistant, Managing Ecologist (Woods), Ecologist, Aquatic Plant Harvester, Conservation Research Coordinator.
-Excluded: All other employees, including temporary employees, managerial employees, confidential employees, guards, office clerical employees, and supervisors as defined in the Act.",32,42.135423,-87.761882,"Glencoe, IL 60022",1,"place","TIGER/Line® from the US Census Bureau","Glencoe","Cook County","IL","60022","US",1,42.2397807417731,-87.4809141430098,NA,NA
 "13-RC-398841","Endeavor Health Clinical Operations","Region 13, Chicago, Illinois","Open","11/09/2026","","","Highland Park","IL","","","","",NA,NA,"International Brotherhood of Teamsters, Local 743",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",109,"","","Included:  All RNs, including RN Patient Care Navigators and Cancer Collaborative Nurses, at the Cancer Infusion Centers affiliated with the North Shore Hospitals (Evanston, Glenbrook, Highland Park) and Swedish Hospital.
 
 Excluded:  All other employees including managers, supervisors and guards under the Act.",NA,42.187424,-87.811865,"Highland Park, IL 60035",1,"place","TIGER/Line® from the US Census Bureau","Highland Park","Lake County","IL","60035","US",1,42.0548102831201,-87.5899457379168,NA,NA
@@ -2256,6 +2220,9 @@ Excluded: All other employees, managerial employees, guards, and supervisors as 
 "13-RC-401832","Volvo Group, North America, LLC","Region 13, Chicago, Illinois","Open","12/21/2026","","","Joliet","IL","","","","",NA,NA,"Teamsters Local Union No. 179",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",4,"","","Included: Data processing clerks, to add an existing unit of Warehouse Operators.
 
 Excluded: Guards, supervisors, managers, maintenance, temporary workers, all other emplpyees.",NA,41.509668,-88.180211,"Joliet, IL 60431",1,"place","TIGER/Line® from the US Census Bureau","Joliet","Will County","IL","60431","US",1,41.3683834194247,-87.9005926501424,NA,NA
+"13-RC-401937","National DCP, LLC","Region 13, Chicago, Illinois","Open","12/22/2026","","","Lockport","IL","","","","",NA,NA,"Teamsters Local Union No. 705",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",40,"","","Included:  All full-time & part-time warehouse workers, warehouse associates, order selectors, put away workers, specialized equipment workers, forklift operators, dry select, leads, loaders, reach truck driver and maintenance workers.
+
+Excluded:  Managers and clerical employees, sales personnel, professional employees, supervisors and security guards as defined by the National Labor Relations Act.",NA,41.58948,-88.05784,"Lockport, IL 60441",1,"place","TIGER/Line® from the US Census Bureau","Lockport","Will County","IL","60441","US",1,42.0785159721612,-88.4922179571354,NA,NA
 "13-RD-295037","Metal Improvement Company, LLC","Region 13, Chicago, Illinois","Open","05/03/2022","","","Addison","IL","","","","",NA,NA,"UFCW 200T",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",10,"","","Included: Machine Operators, Shipping & Receiving employees, Maintenance employees and Quality Control employees
 
 Excluded: Supervisors, Managers and Professionals",NA,41.93106,-88.01305,"Addison, IL 60101",1,"place","TIGER/Line® dataset from the US Census Bureau","Addison","Dupage County","IL","60101","US",1,42.0618920588432,-88.4201249299135,NA,NA
@@ -2390,9 +2357,6 @@ Excluded: Store managers, assistant managers, official clericals, guards, profes
 Excluded: Store managers, assistant managers, official clericals, guards, professionals, supervisors
 ",NA,38.603679,-90.559271,"Ellisville, MO 63011",1,"place","TIGER/Line® from the US Census Bureau","Ellisville","St. Louis County","MO","63011","US",1,38.4044049129081,-90.250768646505,NA,NA
 "14-RC-401369","First Student","Region 14, Saint Louis, Missouri","Open","12/15/2026","","","Glen Carbon","IL","","","","",NA,NA,"Teamsters Local 525",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",92,"","","Included: All Drivers & Monitors Excluded: Office staff, Admin & Mechanics",NA,38.74838,-89.98316,"Glen Carbon, IL 62034",1,"place","TIGER/Line® from the US Census Bureau","Glen Carbon","Madison County","IL","62034","US",1,38.9868638347789,-89.8267519303447,NA,NA
-"14-RC-401568","Travel Centers of America","Region 14, Saint Louis, Missouri","Open","12/16/2026","","","Foristell","MO","","","","",NA,NA,"Teamsters Local 618",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",2,"","","Included: Truck Service Advisors III
-
-Excluded: Office clerical, professional employees, guards and supervisors as defined in the Act.",NA,38.81505,-90.95597,"Foristell, MO 63348",1,"place","TIGER/Line® from the US Census Bureau","Foristell","St. Charles County","MO","63348","US",1,38.4683350537915,-91.3153050809533,NA,NA
 "14-RD-327273","Starbucks Corporation","Region 14, Saint Louis, Missouri","Open","10/04/2023","","","Nichols Hills","OK","","","","",NA,NA,"Chicago and Midwest Regional Joint Board of Workers United",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",27,"","","Included: All full and regular part-time hourly Baristas and Shift Supervisors;
 Excluded: Store Managers, office clerical employees, professional employees, guards, supervisors, all other employees",NA,34.694028,-99.912395,"Hollis, OK 73550",1,"place","TIGER/Line® from the US Census Bureau","Hollis","Harmon County","OK","73550","US",1,34.9263478376689,-99.5622305458025,NA,NA
 "14-RD-347354","SSM Health Saint Louis University Hospital","Region 14, Saint Louis, Missouri","Open","07/31/2024","","","Saint Louis","MO","","","","",NA,NA,"National Nurses Organizing Committee-National Nurses United, AFL-CIO",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",563,"","","INCLUDED: 
@@ -2473,6 +2437,10 @@ Employees
 
 Excluded:
 All other employees hired for work as salespersons, customer service representatives, security guards, clerical workers and supervisors as defined by the National Labor Relations Act of 194 7.",NA,29.958304,-90.077,"New Orleans, LA 70112",1,"place","TIGER/Line® from the US Census Bureau","New Orleans","Orleans Parish","LA","70112","US",1,30.3983145264503,-90.5357174027693,NA,NA
+"15-RC-401905","Starbucks Corporation","Region 15, New Orleans, Louisiana","Open","12/21/2026","","","Lafayette","LA","","","","",NA,NA,"Workers United a/w SEIU",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",20,"","","Included:
+All full-time and regular part-time baristas and shift supervisors
+
+Excluded: Store Mgrs., office clericals, guards and supervisors as defined by Act,",NA,30.24171,-91.991044,"Lafayette, LA 70501",1,"place","TIGER/Line® from the US Census Bureau","Lafayette","Lafayette Parish","LA","70501","US",1,30.0430680844272,-91.9746419479831,NA,NA
 "16-RC-288492","MVM, Inc.","Region 16, Fort Worth, Texas","Open","01/05/2022","","","McAllen","TX","A","Single Labor Organization","Initial","03/16/2022",188,3,"INTERNATIONAL UNION, SECURITY, POLICE AND FIRE PROFESSIONALS OF AMERICA (SPFPA)",54,"",NA,"",NA,78,132,"",3,"","","INCLUDED: All full-time and regular part-time Child and Family Protection Care Specialists employed by the Employer at its facility located at 220 South K Center, McAllen TX 78501.
 
 EXCLUDED: All other employees, including office clerical employees, professional employees, confidential employees, managers, non-guard employees under Section 9(b)(3) of the Act and supervisors as defined by the Act. 
@@ -2524,10 +2492,13 @@ Excluded: All other employees, office clerical employees, professional employees
 
 Excluded: All other employees, guards, and supervisors as defined in the Act.
  othere thinng that need to be added to hte resto fo in  you will will joust ifffication",NA,29.813142,-95.309789,"Houston, TX 77001",1,"place","TIGER/Line® from the US Census Bureau","Houston","Harris County","TX","77001","US",1,30.0241998485299,-95.6162972838293,NA,NA
-"16-RC-399214","International Automotive Components Group North America, Inc.","Region 16, Fort Worth, Texas","Open","11/13/2026","","","Arlington","TX","","","","",NA,NA,"INTERNATIONAL UNION, UNITED AUTOMOBILE, AEROSPACE, AND AGRICULTURAL IMPLEMENT WORKERS OF AMERICA (UAW)",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",400,"","","Included: All full-time and regular part-time production and maintenance employees, including machines operator, fork lift driver, assemblers, team leaders, quality techs, cherry pickers, quality inspectors, and cage clerks.
+"16-RC-399214","International Automotive Components Group North America, Inc.","Region 16, Fort Worth, Texas","Open","11/13/2026","","","Arlington","TX","A","Single Labor Organization","Initial","12/17/2026",362,2,"INTERNATIONAL UNION, UNITED AUTOMOBILE, AEROSPACE, AND AGRICULTURAL IMPLEMENT WORKERS OF AMERICA (UAW)",253,"",NA,"",NA,67,320,"",NA,"","INTERNATIONAL UNION, UNITED AUTOMOBILE, AEROSPACE, AND AGRICULTURAL IMPLEMENT WORKERS OF AMERICA (UAW)","Included:  All full-time and regular part-time production and maintenance employees, including machine operators, fork lift drivers, assemblers, team leaders, quality techs, cherry pickers, quality inspectors, and cage clerks employed by the Employer at its facility located at 2919 East Division Street, Building A, Suite 100, Arlington, Texas 76011.
+
+Excluded: All other employees, including temporary employees, office clericals, confidential employees, managers, guards, and supervisors as defined in the Act.
+","","","",400,"","INTERNATIONAL UNION, UNITED AUTOMOBILE, AEROSPACE, AND AGRICULTURAL IMPLEMENT WORKERS OF AMERICA (UAW)","Included: All full-time and regular part-time production and maintenance employees, including machines operator, fork lift driver, assemblers, team leaders, quality techs, cherry pickers, quality inspectors, and cage clerks.
 
 
-Excluded: All temporary employees, office clericals, supervisors, managers, guards, and confidential employees.",NA,32.635563,-97.148829,"Arlington, TX 76001",1,"place","TIGER/Line® from the US Census Bureau","Arlington","Tarrant County","TX","76001","US",1,32.5537155176391,-97.0859758154714,NA,NA
+Excluded: All temporary employees, office clericals, supervisors, managers, guards, and confidential employees.",362,32.635563,-97.148829,"Arlington, TX 76001",1,"place","TIGER/Line® from the US Census Bureau","Arlington","Tarrant County","TX","76001","US",1,32.5537155176391,-97.0859758154714,NA,NA
 "16-RC-399860","AMG Technology Investment Group, LLC","Region 16, Fort Worth, Texas","Open","11/23/2026","","","Hudson Oaks","TX","","","","",NA,NA,"Communications Workers of America, AFL-CIO",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",20,"","","INCLUDED: OSP Field Technicians and OSP Locator Technicians.
 
 EXCLUDED: All other employees, including secretaries or clerical employees who handle
@@ -2536,7 +2507,6 @@ and Department Managers; (b) guards, and supervisors as defined in the Act.",NA,
 "16-RC-401305","Texas New Mexico Power Company","Region 16, Fort Worth, Texas","Open","12/14/2026","","","Clifton","TX","","","","",NA,NA,"INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS, AFL-CIO, CLC",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",10,"","","Included: All regular full time and part time AMS Meter Technicians employed by Texas New Mexico Power Company.
 
 Excluded: All other employees, including office, clerical employees, professional employees, guards and supervisors as defined by the Act.",NA,31.791801,-97.520315,"Clifton, TX 76634",1,"place","TIGER/Line® from the US Census Bureau","Clifton","Bosque County","TX","76634","US",1,32.232743107467,-98.0162636515727,NA,NA
-"16-RC-401515","SAFB Barbershop","Region 16, Fort Worth, Texas","Open","12/16/2026","","","Sheppard Afb","TX","","","","",NA,NA,"UFCW Local 1000",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",10,"","","Included: All full-time and regular part-time barbershop employees employed At SAFB Barbershop at its main barbershop location, 220 Community Center Drive, Bldg 239, Sheppard AFB, TX 76311, and its mini mall barbershop location, 740 Avenue H, Sheppard AFB, TX 76311. Excluded: All Managers, supervisors, guards, and professional employees as defined by the act",NA,33.969524,-98.509016,"Sheppard AFB, TX 76311",1,"place","TIGER/Line® from the US Census Bureau","Sheppard AFB","Wichita County","TX","76311","US",1,33.9813368559552,-98.5216301195651,NA,NA
 "16-RD-393059","Starbucks Coffee Company","Region 16, Fort Worth, Texas","Open","08/18/2026","","","San Antonio","TX","","","","",NA,NA,"Workers United",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",14,"","","Included: All full-time and regular part-time Baristas and shift Supervisors Employed by the Employer at its 200 E. Houston Street, San Antonio, TX 78205 Facility.
 
 Excluded: Official Clerical Employees, Store managers, Professional Employees, Guards, and Supervisors as Defined in the Act.",NA,29.468413,-98.528889,"San Antonio, TX 78201",1,"place","TIGER/Line® from the US Census Bureau","San Antonio","Bexar County","TX","78201","US",1,29.22639034363,-98.8826331811059,NA,NA
@@ -2679,9 +2649,6 @@ Excluding: Air Care Flight Paramedics, Community Paramedics, Coordinators­Ambul
 
 Excluded: Deputy Chiefs",NA,43.79719,-90.07735,"Mauston, WI 53948",1,"place","TIGER/Line® from the US Census Bureau","Mauston","Juneau County","WI","53948","US",1,44.2405027737138,-90.1546333453957,NA,NA
 "18-RC-401067","Vantage DLH LLC","Region 18, Minneapolis, Minnesota","Open","12/09/2026","","","Duluth","MN","","","","",NA,NA,"Teamsters General Local Union No. 346",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",16,"","","Included: All full-time and regular part-time line services technicians, line service leads, line service supervisors and GSE Mechanics employed by Vantage DLH LLC. excluding office clerical employees, managerial employees, guards and supervisors as defined by the National Labor Relations Act and all other employees. Excluded: none",NA,47.005566,-92.001934,"Duluth, MN 55801",1,"place","TIGER/Line® from the US Census Bureau","Duluth","St. Louis County","MN","55801","US",1,47.3185900696482,-92.1713705108851,NA,NA
-"18-RC-401458","CHI St. Joseph's Health","Region 18, Minneapolis, Minnesota","Open","12/16/2026","","","Park Rapids","MN","","","","",NA,NA,"Minnesota Nurses Association",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",1,"","","Included:  All fulltime, regular parttime, per diem, and casual RN's in the Discharge Planner Unit employed at CHI St. Joseph's Health, to be added to the existing RN Bargaining unit.
-
-Excluded:  All supervisory, managerial employees, confidential employees, and guards as defined by the act, and all other employees not listed above.",NA,46.984699,-95.09935,"Park Rapids, MN 56470",1,"place","TIGER/Line® from the US Census Bureau","Park Rapids","Hubbard County","MN","56470","US",1,46.727032711125,-95.4375408577867,NA,NA
 "18-RC-401663","CSL Plasma, Inc.","Region 18, Minneapolis, Minnesota","Open","12/17/2026","","","Rapid City","SD","","","","",NA,NA,"International Brotherhood of Teamsters, Local 120",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",4,"","","Included: All full-time and regular part-time licensed Paramedics, Practical Nurses, Registered Nurses working in Rapid City Location 
 Excluded: All managers, guards, supervisors, administrative assistants and all ther employees as defined by the national labor relations act",NA,44.145868,-103.206866,"Rapid City, SD 57701",1,"place","TIGER/Line® from the US Census Bureau","Rapid City","Meade County","SD","57701","US",1,44.6255686791923,-103.040494091728,NA,NA
 "18-RC-401806","River Hills Community Health Center","Region 18, Minneapolis, Minnesota","Open","12/18/2026","","","Ottumwa","IA","","","","",NA,NA,"River Hills United, A Committee of Teamsters Local 90",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",7,"","","Included: All Employees Excluded: Supervisors as defined by the Act",NA,41.030933,-92.409827,"Ottumwa, IA 52501",1,"place","TIGER/Line® from the US Census Bureau","Ottumwa","Wapello County","IA","52501","US",1,41.3104991226846,-92.8124136233278,NA,NA
@@ -2694,6 +2661,9 @@ Excluded:  Management.",177,43.159363,-88.121527,"Menomonee Falls, WI 53051",1,"
 Excluded: Residential + office workers",NA,45.168896,-93.574586,"Rogers, MN 55374",1,"place","TIGER/Line® dataset from the US Census Bureau","Rogers","Hennepin County","MN","55374","US",1,44.7853207172419,-93.1914568340265,NA,NA
 "18-RD-367806","GEIM Solutions Inc./Grubbs Mech.","Region 18, Minneapolis, Minnesota","Open","06/17/2025","","","Bristol","WI","","","","",NA,NA,"Pipefitters Union Local 597",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",5,"","","Included: Presiding Employees
 Excluded: None",NA,42.553518,-88.028986,"Bristol, WI 53104",1,"place","TIGER/Line® dataset from the US Census Bureau","Bristol","Kenosha County","WI","53104","US",1,42.5066326558002,-87.6000463478365,NA,NA
+"18-RD-401927","Mayo Health Systems","Region 18, Minneapolis, Minnesota","Open","12/18/2026","","","Mankato","MN","","","","",NA,NA,"IUOE, Local 70",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",104,"","","Included: All regular full-time and part-time Biomedical Technician employees.
+
+Excluded: Maintenance Engineers, Operating Engineers, administrative personnel, supervisory employees. students and all other employees of Mayo Clinic Health System in Mankato",NA,44.128325,-93.978863,"Mankato, MN 56001",1,"place","TIGER/Line® from the US Census Bureau","Mankato","Blue Earth County","MN","56001","US",1,44.541803620816,-94.2202244192046,NA,NA
 "18-RM-348364","Marathon Petroleum Logistics Services LLC","Region 18, Minneapolis, Minnesota","Open","08/14/2024","","","Saint Paul Park","MN","A","Single Labor Organization","Initial","09/05/2024",29,NA,"Teamsters Local 120",8,"",NA,"",NA,14,22,"",NA,"","","All full-time Transport Drivers employed by the Employer out of its facility currently located at 125 4th Ave., Newport, MN 55055; excluding all other employees, professional employees, technical employees, managerial employees, confidential employees, temporary employees and guards and supervisors as defined by the Act.","","","",29,"","","Included: All full-time Transport Drivers employed out of 125 4th Ave., Newport, MN 55055.
 
 Excluded: All professional employees, technical employees, managerial employees, confidential employees, temporary employees, guards, supervisors, and all other employees not listed as included in the bargaining unit description.",29,44.822826,-92.989204,"Saint Paul Park, MN 55071",1,"place","TIGER/Line® dataset from the US Census Bureau","Saint Paul Park","Washington County","MN","55071","US",1,45.0995434122855,-92.997369420033,NA,NA
@@ -2783,14 +2753,6 @@ All regular full time and part-time Inventory Control employees working at the f
 
 Excluded: 
 All other employees including supervisors, and guards as defined by the Act.",NA,47.719292,-116.96746,"Post Falls, ID 83854",1,"place","TIGER/Line® from the US Census Bureau","Post Falls","Kootenai County","ID","83854","US",1,47.48615887232,-116.535411761186,NA,NA
-"19-RC-399717","Portland General Electric Company","Region 19, Seattle, Washington","Open","11/20/2026","","","Beaverton","OR","A","Single Labor Organization","Initial","12/15/2026",3,NA,"International Brotherhood of Electrical Workers Local 125",2,"",NA,"",NA,NA,2,"",NA,"","International Brotherhood of Electrical Workers Local 125","Included: All full-time and regular part-time Senior Resource Schedulers who are assigned to or regularly perform line crew coordination work readiness functions in the permitting department, Eastern, Southern, Western, and Central Districts. 
-
-Excluded: All other employees, including employees whose work is exclusively associated with substation, metering, or other operations unrelated to line crew coordination work readiness functions, managerial employees, confidential employees, and guards and supervisors as defined in the Act.
-","","","",3,"","International Brotherhood of Electrical Workers Local 125","Included:
-All full-time and regular part-time senior resource schedulers working as line crew coordinators employed by the Employer in its Southern, Eastern, Central, and Western regions.
-
-Excluded:
-All other employees, managerial employees, confidential employees, and guards and supervisors as defined in the Act.",3,45.496289,-122.800146,"Beaverton, OR 97005",1,"place","TIGER/Line® from the US Census Bureau","Beaverton","Washington County","OR","97005","US",1,45.2968754615552,-123.281802084303,NA,NA
 "19-RC-399831","Providence Health & Services-Washington d/b/a Providence Regional Medical Center Everett","Region 19, Seattle, Washington","Open","11/19/2026","","","Everett","WA","","","","",NA,NA,"United Food and Commercial Workers Local 3000, affiliated with the United Food and Commercial Workers International Union, AFL-CIO",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",6,"","","Included: All full time, regular part time, and per diem Data Abstractors registered Nurses employed working remotely for or through  PRMCE at 1700 13th St., Everett, Washington, 98201 and all other eligible employees defined by the act, these workers are seeking a self determination election to join the Providence Regional Medical Center Everett RN Contract. 
 
 Excluded: managers and all guards and supervisors as defined by the act.",NA,47.988661,-122.199795,"Everett, WA 98201",1,"place","TIGER/Line® from the US Census Bureau","Everett","Snohomish County","WA","98201","US",1,47.89190588841,-122.039988611337,NA,NA
@@ -2825,6 +2787,13 @@ Excluded  - Supervisors and guards as defined in the Act.",NA,45.507856,-122.690
 
 Excluded: Managers, Confidential and guards as defined by the Act.
 ",NA,45.678996,-122.720499,"Vancouver, WA 98660",1,"place","TIGER/Line® from the US Census Bureau","Vancouver","Clark County","WA","98660","US",1,45.6183435055695,-122.593430366554,NA,NA
+"19-RC-401438","Nisga'a Tek, LLC","Region 19, Seattle, Washington","Open","12/15/2026","","","Fairchild AFB","WA","","","","",NA,NA,"International Association of Machinists and Aerospace Workers, District 160",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",16,"","","Included:  
+
+All full-time and regular part-time Standardizations Evaluations Specialists, Operations Training Specialists, Aircrew Schedulers, Aircrew Scheduler Leads, and Administrative Assistants employed by Nisga'a Tek, LLC at their Fairchild AFB, WA operation.
+
+Excluded:
+
+All other employees as defined in the Act.  Administrative Assistants should be included in the unit due to the nature of the work they perform.",NA,47.633161,-117.654603,"Fairchild AFB, WA 99011",1,"place","TIGER/Line® from the US Census Bureau","Fairchild AFB","Spokane County","WA","99011","US",1,47.7130755014025,-117.523811823657,NA,NA
 "19-RD-398149","Bozeman Health Big Sky Medical Center, LLC","Region 19, Seattle, Washington","Open","10/29/2026","","","Big Sky","MT","","","","",NA,NA,"Montana Nurses Association, American Federation of Teachers, AFL-CIO",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",26,"","","Included: 
 
 All RNs and APRNs included in the collective bargaining unit.
@@ -2923,14 +2892,16 @@ Excluded: Confidential employees, guards, managers, and supervisors as defined i
 "20-RC-399960","Hawaii Theatre Center","Region 20, San Francisco, California","Open","11/24/2026","","","Honolulu","HI","","","","",NA,NA,"IATSE Local 665",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",5,"","","INCLUDED: All Production Technicians
 
 EXCLUDED: All other employees, Managers, Guards and supervisors as defined by the act.",NA,21.316548,-157.845053,"Honolulu, HI 96813",1,"place","TIGER/Line® from the US Census Bureau","Honolulu","Honolulu County","HI","96813","US",1,20.8204453821793,-157.373301734074,NA,NA
-"20-RC-400094","NorCal Produce, Inc. (UNFI)","Region 20, San Francisco, California","Open","11/25/2026","","","West Sacramento","CA","","","","",NA,NA,"Teamsters Local 150",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",6,"","","The current unit includes the following job classifications:
+"20-RC-400094","NorCal Produce, Inc. (UNFI)","Region 20, San Francisco, California","Open","11/25/2026","","","West Sacramento","CA","A","Single Labor Organization","Initial","12/17/2026",6,NA,"Teamsters Local 150",5,"",NA,"",NA,1,6,"",NA,"","Chauffeurs, Teamsters and Helpers, Local No. 150","Included: All full-time and regular part-time Quality Assurance Inspectors and Quality Assurance Inspectors Senior employed by the Employer at its facility located at 2995 Oates Street, West Sacramento, California.
+
+Excluded: All other employees, confidential employees, managers, guards, and supervisors as defined in the Act.","","","",6,"","Chauffeurs, Teamsters and Helpers, Local No. 150","The current unit includes the following job classifications:
 All local truck drivers and warehouse employees employed by the Employer at its facility located at 2995 West Oates Street, West Sacramento, CA 95691.
 
 Teamsters Local 150 petitions for the following employees to join the existing Teamsters Local 150 bargaining unit.
 ? Quality Assurance Inspectors
 
 Excluded:
-All other employees, including all bona fide managers and supervisors as defined under the Act, and all guards.",NA,38.591854,-121.537801,"West Sacramento, CA 95605",1,"place","TIGER/Line® from the US Census Bureau","West Sacramento","Yolo County","CA","95605","US",1,38.1025541885772,-121.296465741879,NA,NA
+All other employees, including all bona fide managers and supervisors as defined under the Act, and all guards.",6,38.591854,-121.537801,"West Sacramento, CA 95605",1,"place","TIGER/Line® from the US Census Bureau","West Sacramento","Yolo County","CA","95605","US",1,38.1025541885772,-121.296465741879,NA,NA
 "20-RC-400289","Aurora Behavioral Healthcare - Santa Rosa, LLC","Region 20, San Francisco, California","Open","12/01/2026","","","Santa Rosa","CA","","","","",NA,NA,"Teamsters Automotive Employees Union Local Union No. 665",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",28,"","","Included:
 Professional Employees Except For Registered Nurses and Physicians: Activities Therapists, Art Therapist, Associate Clinical Social Worker, Associate Inpatient Therapists, Chaplains, Chemical Dependence Counselors, Group Facilitators, Lead Therapists, Licensed Clinical Social Worker, Licensed Inpatient Therapists, Marriage and Family Therapists, Music Therapists, Professional Clinical Counselor, Recreation Therapists, and Occupational Therapists.
 
@@ -3085,9 +3056,6 @@ prof. ees confidential ees guards & supervisors as defined by the act.
 
 Excluded: All other employees, Guards and Supervisors.
 ",NA,32.724103,-117.170912,"San Diego, CA 92101",1,"place","TIGER/Line® from the US Census Bureau","San Diego","San Diego County","CA","92101","US",1,32.3594808615594,-117.090264434808,NA,NA
-"21-RC-399958","Vin Lux, LLC","Region 21, Los Angeles, California","Open","11/24/2026","","","Buena Park","CA","","","","",NA,NA,"Teamsters Local 952, International Brotherhood of Teamsters",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",39,"","","Included: All regular full-time and part-time Warehouse Associates I, Warehouse Leads, Truck Drivers, Lead Delivery Drivers, and Inbound Outbound Coordinators employed by the Employer at its facility located at 5660 Knott Ave., Buena Park, CA.
-
-Excluded: Standard exclusions",NA,33.846302,-118.012225,"Buena Park, CA 90620",1,"place","TIGER/Line® from the US Census Bureau","Buena Park","Orange County","CA","90620","US",1,33.4522690785908,-118.15134793734,NA,NA
 "21-RC-400832","Keck Medical Center of USC","Region 21, Los Angeles, California","Open","12/08/2026","","","Arcadia","CA","","","","",NA,NA,"National Union of Healthcare Workers",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",5,"","","Included: All full-time, regular part-time and per diem Service and Technical employees in the USC Arcadia Clinical Laboratory, Norris Comprehensive Cancer Center including: Laboratory Assistants and Laboratory Assistants, Non-Phlebotomy currently located at 125 W Huntington Dr Building A & B, Arcadia, CA 91006, 125 W Huntington Dr Building A Suite A100, Arcadia, CA 91007, 57 Wheeler Ave. Unit D Arcadia, CA 91006, and floated to 9033 Wilshire Blvd. Beverly Hills, CA 90211, 5832 Beach Blvd. Buena Park, CA 90621, 3500 Barranca Pkwy. Suite 200 Irvine, CA 92606, 500 Virgil Ave. Los Angeles, CA 90020, 25751 McBean Pkwy Santa Clarita, CA 91355, 1500 San Pablo Street Los Angeles, CA 90033, 1441 Eastlake Ave Los Angeles, CA 90033, Armour Globe into the Norris Bargaining Unit of the NUHW
 Keck Norris contract.
 
@@ -3104,6 +3072,12 @@ Excluded: All other employees, including guards and supervisors as defined in th
 "21-RC-401849","Care Ambulance San Diego","Region 21, Los Angeles, California","Open","12/21/2026","","","San Diego","CA","","","","",NA,NA,"International Association of EMTs and Paramedics (IAEP), National Association of Government Employees (NAGE)",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",126,"","","Included: All Regular full-time, part-time and per diem EMTs and Paramedics employed by the Employer at all stations, operations centers, and deployment centers utilized by the employer.
 
 Excluded: All other employees, office clerical employees, professional employees, managerial employees, guards, and supervisors as defined in the Act.",NA,32.724103,-117.170912,"San Diego, CA 92101",1,"place","TIGER/Line® from the US Census Bureau","San Diego","San Diego County","CA","92101","US",1,32.3965646542924,-116.852941300136,NA,NA
+"21-RC-401896","ClarkWestern Dietrich Building Systems LLC","Region 21, Los Angeles, California","Open","12/21/2026","","","Riverside","CA","","","","",NA,NA,"United Steel, Paper and Forestry, Rubber, Manufacturing, Energy, Allied Industrial and Service Workers International Union, AFl-CIO, CLC",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",100,"","","Included: All full and regular part time production, shipping, receiving and maintenance employees at the Company’s Riverside, California location. 
+
+Excluded: Excluding all other employees, including all temporary employees, managerial employees, office clerical, guards and supervisors as defined by the Act.",NA,33.99504,-117.373184,"Riverside, CA 92501",1,"place","TIGER/Line® from the US Census Bureau","Riverside","Riverside County","CA","92501","US",1,34.0906766579048,-117.336016850404,NA,NA
+"21-RC-401952","BeneSys Inc.","Region 21, Los Angeles, California","Open","12/22/2026","","","San Diego","CA","","","","",NA,NA,"Teamsters, Chauffeurs, Warehousemen & Helpers Local Union No. 542, International Brotherhood of Teamsters",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",6,"","","Included:  All Full Time and part Time, Office Clerical staff
+
+Excluded:  All other employees, and Supervisors and Managers",NA,32.724103,-117.170912,"San Diego, CA 92101",1,"place","TIGER/Line® from the US Census Bureau","San Diego","San Diego County","CA","92101","US",1,32.4647174216657,-116.846684560062,NA,NA
 "21-RD-320226","Starbucks Corporation","Region 21, Los Angeles, California","Open","06/20/2023","","","Lakewood","CA","","","","",NA,NA,"Starbucks Workers United",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",30,"","","Included:  All full-time and regular part-time Baristas and Shift Supervisors.
 
 Excluded:  All Store Managers.",NA,33.845624,-118.14645,"Lakewood, CA 90712",1,"place","TIGER/Line® dataset from the US Census Bureau","Lakewood","Los Angeles County","CA","90712","US",1,33.3529198660312,-118.199185509584,NA,NA
@@ -3222,9 +3196,35 @@ EXCLUDED:  All service and maintenance employees, office clerical employees, pro
 "22-RC-393863","X-L Plastics, Inc.","Region 22, Newark, New Jersey","Open","08/27/2026","","","Clifton","NJ","","","","",NA,NA,"Local 713 IBOTU",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",140,"","","Included: All Full-time and Part-time Laborers, general laborers, operation, drivers and warehouse employees
 
 Excluded: All leads, office clerical, managers, guards, professionals and supervisors as defined in the Act.",NA,40.877949,-74.141237,"Clifton, NJ 07011",1,"place","TIGER/Line® from the US Census Bureau","Clifton","Passaic County","NJ","7011","US",1,40.7386180738816,-74.146527416535,NA,NA
-"22-RC-394785","White Cap, L.P.","Region 22, Newark, New Jersey","Open","09/11/2026","","","Mountainside","NJ","","","","",NA,NA,"IBT Local 863",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",35,"","","INCLUDED:  Drivers
+"22-RC-394785","White Cap, L.P.","Region 22, Newark, New Jersey","Open","09/11/2026","","","Mountainside","NJ","A","Single Labor Organization","Initial","12/23/2026",35,1,"IBT Local 863",26,"",NA,"",NA,5,32,"",1,"","International Brotherhood of Teamsters Local 863","INCLUDED: All full-time and regular part-time drivers employed by the Employer in the following six New Jersey branches:
+(1) 1511 Tonnelle Avenue, North Bergen, NJ; (2) 203 Mill Road, Edison, NJ; (3) 799 Edwards Road, Parsippany, NJ; (4) 287 Cheesequake Road, Parlin, NJ; (5) 301 Hartle Street, Sayreville, NJ; and (6) 103 Somogyi Court, South Plainfield, NJ.
 
-EXCLUDED:  All others",NA,40.680701,-74.358394,"Mountainside, NJ 07092",1,"place","TIGER/Line® from the US Census Bureau","Mountainside","Union County","NJ","7092","US",1,40.2494593715189,-74.2751147633145,NA,NA
+EXCLUDED: All office clerical employees, confidential employees, drivers employed by the Employer at branches other than the six listed above, managerial employees, guards, professional employees and supervisors as defined in the Act, and all other employees.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+","","","",35,"","International Brotherhood of Teamsters Local 863","INCLUDED:  Drivers
+
+EXCLUDED:  All others",35,40.680701,-74.358394,"Mountainside, NJ 07092",1,"place","TIGER/Line® from the US Census Bureau","Mountainside","Union County","NJ","7092","US",1,40.2494593715189,-74.2751147633145,NA,NA
 "22-RC-398389","US Foods, Inc.","Region 22, Newark, New Jersey","Open","11/02/2026","","","Perth Amboy","NJ","A","Single Labor Organization","Initial","12/18/2026",31,NA,"Building Material Teamsters, Local 282, IBT",20,"",NA,"",NA,7,27,"",1,"","Building Material Teamsters, Local 282, IBT","INCLUDED: All full-time and regular part-time Yard Jockeys and Fleet Mechanics employed by the Employer at its 1051 Amboy Avenue, Perth Amboy, New Jersey facility.
 
 EXCLUDED: All office clerical employees, managers, guards, professionals and supervisors as defined by the Act, and all other employees.
@@ -3247,6 +3247,9 @@ EXCLUDED:  Supervisors and Managers",NA,40.828399,-74.093886,"East Rutherford, N
 "22-RC-401103","SUSSEX COUNTY IMAGING, LLC D/B/A IMAGECARE CENTERS","Region 22, Newark, New Jersey","Open","12/09/2026","","","Sparta","NJ","","","","",NA,NA,"INTERNATIONAL BROTHERHOOD OF TEAMSTERS LOCAL NO. 125",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",16,"","","INCLUDED:  All full time and regular part time front desk employees
 
 EXCLUDED:  All other employees under the Act.",NA,41.03343,-74.63849,"Sparta, NJ 07871",1,"place","TIGER/Line® from the US Census Bureau","Sparta","Sussex County","NJ","7871","US",1,40.8566707455798,-74.8094581360517,NA,NA
+"22-RC-401221","Bridgewater Resources, Inc. d/b/a Interstate Waste Services","Region 22, Newark, New Jersey","Open","12/11/2026","","","Teaneck","NJ","","","","",NA,NA,"International Brotherhood of Teamsters, Local 125",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",10,"","","INCLUDED:  All full time and regular part time drivers, operators, mechanics, welders
+
+EXCLUDED:  All other employees under the Act.",NA,40.890317,-74.011478,"Teaneck, NJ 07666",1,"place","TIGER/Line® from the US Census Bureau","Teaneck","Bergen County","NJ","7666","US",1,40.9035159393849,-73.6360463401357,NA,NA
 "22-RD-190318","Laminated Board, Inc.","Region 22, Newark, New Jersey","Open","12/21/2016","","","Linden","NJ","","","","",NA,NA,"Retail, Wholesale, Department Store Union, Local 262 (RWDSU/UFCW)",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",38,"","","Included:  All full time and regular part time mechanics & Warehouse employees.
 Excluded:  Office clerical employees, confidential employees, officers, managers, professional  guards and supervisors.",NA,40.626953,-74.250939,"Linden, NJ 07036",1,"place","TIGER/Line® dataset from the US Census Bureau","Linden","Union County","NJ","7036","US",1,41.0256742728243,-74.5852443513672,NA,NA
 "22-RD-309942","Simpson & Brown, Inc.","Region 22, Newark, New Jersey","Open","01/06/2023","","","Perth Amboy","NJ","","","","",NA,NA,"Teamsters Local 469",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",4,"","","INCLUDED:  All full-time and regular part-time truck drivers employed by the Employer 
@@ -3634,13 +3637,6 @@ All full-time and part-time Detention and Transport Officers
 
 Excluded:
 Office Clerical Employees, Supervisors, Non-Guards and all others as defined in the NLRB Act.",70,27.797802,-97.399067,"Corpus Christi, TX 78401",1,"place","TIGER/Line® from the US Census Bureau","Corpus Christi","Nueces County","TX","78401","US",1,27.3309457794957,-97.5621429576801,NA,NA
-"28-RC-397929","Avis Budget Car Rental Services, Inc.","Region 28, Phoenix, Arizona","Open","10/26/2026","","","El Paso","TX","A","Single Labor Organization","Initial","11/30/2026",5,NA,"General Drivers, Warehousemen and Helpers, Teamsters Local Union 745",4,"",NA,"",NA,NA,4,"",NA,"","General Drivers, Warehousemen and Helpers, Teamsters Local Union 745","INCLUDED:  All full-time and regular part-time Technician B and Oil and Tire Changer employees employed by Avis Budget Car Rental Services Inc., employed by the Employer at its facility located at 6505 Convair Rd., Suite 400, El Paso, Texas.
-
-EXCLUDED:  All other employees, office clerical employees, confidential employees, guards, managers and supervisors as defined by the Act.","","","",5,"","General Drivers, Warehousemen and Helpers, Teamsters Local Union 745","Employees Included:
-All mechanics and technicians
-
-Employees Excluded:
-Supervisors",5,31.763608,-106.484592,"El Paso, TX 79901",1,"place","TIGER/Line® from the US Census Bureau","El Paso","El Paso County","TX","79901","US",1,31.6963677487718,-106.343550749566,NA,NA
 "28-RC-397988","USA Today Co., d/b/a Arizona Daily Star","Region 28, Phoenix, Arizona","Open","10/27/2026","","","Tucson","AZ","A","Single Labor Organization","Initial","12/01/2026",20,NA,"TNG-CWA Local 39213 Media Guild of the West",19,"",NA,"",NA,NA,19,"",NA,"","TNG-CWA Local 39213 Media Guild of the West","INCLUDED:  All full-time and regular part-time Reporters, Photojournalists, and 
 Production Editors employed by the Arizona Daily Star at its facility currently located at 
 201 North Bonita Avenue, Tucson, AZ 85745.  
@@ -3662,15 +3658,6 @@ All office clerical employees, Guards and Supervisors as defined in the ACT.",NA
 "28-RC-398398","Mission Support & Test Services, LLC","Region 28, Phoenix, Arizona","Open","10/28/2026","","","Las Vegas","NV","","","","",NA,NA,"",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",7,"","","Included: All full time and regular part-time Training Instructors employed by the Employer at the Nevada National Sercurity Sites.
 
 Excluded: All other employees, office clerical employees, confidential employees, managerial employees, and supervisors as defined in the Act.",NA,36.17372,-115.10647,"Las Vegas, NV 89101",1,"place","TIGER/Line® from the US Census Bureau","Las Vegas","Clark County","NV","89101","US",1,36.5543181818587,-115.238674738911,NA,NA
-"28-RC-399395","MGM Grand Hotel, LLC d/b/a MGM Resorts International","Region 28, Phoenix, Arizona","Open","11/16/2026","","","Las Vegas","NV","A","Single Labor Organization","Initial","12/04/2026",104,NA,"General Teamsters, Airline, Aerospace and Allied Employees, Warehousemen, Drivers, Construction, Rock and Sand, Local 986",83,"",NA,"",NA,NA,83,"",NA,"","General Teamsters, Airline, Aerospace and Allied Employees, Warehousemen, Drivers, Construction, Rock and Sand, Local 986, an affiliate of the International Brotherhood of Teamsters","INCLUDED:  All full-time, regular part-time and On-Call Front Desk Agent, Front Desk 
-Guest Services Representative and Clerk Cashier HD. 
-
-EXCLUDED:  All other employees, office clerical employees, professional employees, 
-guards, managers and supervisors as defined by the Act.","","","",102,"","General Teamsters, Airline, Aerospace and Allied Employees, Warehousemen, Drivers, Construction, Rock and Sand, Local 986, an affiliate of the International Brotherhood of Teamsters","Included: 
-All full-time, part-time and on-call Clerk Front Desk Agents, Lead Clerk Front Desk Agents, Clerk Cashier HD, Lead Clerk Cashier HD, Rep Front SVCS Guest and Lead Rep Front SVCS Guest employed by the Employer at its facility in Las Vegas Nevada.
-
-Excluded:
-Employees already represented by a labor organization, and all other employees, guards and supervisors, as defined by the Act.",104,36.17372,-115.10647,"Las Vegas, NV 89101",1,"place","TIGER/Line® from the US Census Bureau","Las Vegas","Clark County","NV","89101","US",1,36.5269755568963,-114.700328732609,NA,NA
 "28-RC-400048","Salado Isolation Mining Contractors, LLC (SIMCO)","Region 28, Phoenix, Arizona","Open","11/24/2026","","","Carlsbad","NM","A","Single Labor Organization","Initial","12/16/2026",7,NA,"United Steel, Paper and Forestry, Rubber, Manufacturing, Energy, Allied Industrial and Service Workers International Union, AFL-CIO, CLC",5,"",NA,"",NA,NA,5,"",NA,"","United Steel, Paper and Forestry, Rubber, Manufacturing, Energy, Allied Industrial and Service Workers International Union, AFL-CIO, CLC","INCLUDED: All full-time and regular part-time Warehouse Clerks/Buyers employed by the Employer at its Waste Isolation Pilot Plant Project Site in Carlsbad, New Mexico.
 
 EXCLUDED: All other employees, office clerical employees, professional employees, guards, and supervisors as defined in the Act.
@@ -3746,11 +3733,6 @@ Director, Wardrobe Supervisor, and Wig Supervisor.
 
 Excluded:
 Supervisors, Guards and all others exempt from the NLRA.",NA,33.703967,-112.351835,"Phoenix, AZ 85001",1,"place","TIGER/Line® from the US Census Bureau","Phoenix","Maricopa County","AZ","85001","US",1,33.2116125380768,-112.407439251334,NA,NA
-"28-RC-401320","Veolia North America, Veolia Water Technologies Inc.","Region 28, Phoenix, Arizona","Open","12/11/2026","","","Sierra Vista","AZ","","","","",NA,NA,"International Brotherhood of Electrical Workers Union, Local 570",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",8,"","","Included:
-Operations and Maintenance Technician 1
-
-Excluded:
-All office clerical employees, guards and supervisors as defined in the Act.",NA,31.571011,-110.170235,"Sierra Vista, AZ 85635",1,"place","TIGER/Line® from the US Census Bureau","Sierra Vista","Cochise County","AZ","85635","US",1,31.6050926841926,-110.226472991434,NA,NA
 "28-RC-401734","Asplundh Tree Expert, LLC","Region 28, Phoenix, Arizona","Open","12/18/2026","","","Peoria","AZ","","","","",NA,NA,"International Brotherhood of Electrical Workers, Local Union 1116",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",34,"","","Included:
 
 Drivers, Groundsman, Trimmers, Climbers, Foreman. 
@@ -4325,9 +4307,9 @@ Excluded: Excluding all temporary employees, contractors, managerial employees, 
 "32-RC-400027","OHK Transport LLC","Region 32, Oakland, California","Open","11/24/2026","","","Visalia","CA","","","","",NA,NA,"",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",45,"","","Included: All drivers
 
 Excluded: All other employees, guards and supervisors as defined in the Act",NA,36.303793,-119.375646,"Visalia, CA 93277",1,"place","TIGER/Line® from the US Census Bureau","Visalia","Tulare County","CA","93277","US",1,36.642105899461,-119.276063744182,NA,NA
-"32-RC-400378","Crosby Street Transit, LLC, subsidiary of Via Transit","Region 32, Oakland, California","Open","12/01/2026","","","Tulare","CA","","","","",NA,NA,"Teamsters Local 517",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",2,"","","Included: Street Utility worker, Road Maintenance.
+"32-RC-400378","Crosby Street Transit, LLC, subsidiary of Via Transit","Region 32, Oakland, California","Open","12/01/2026","","","Tulare","CA","A","Single Labor Organization","Initial","12/23/2026",2,NA,"Teamsters Local 517",2,"",NA,"",NA,NA,2,"",NA,"","Teamsters Local 517","All full-time and regular part-time road maintenance workers employed by the Employer at or from its facility located at 25430 Rd 140, Tulare, CA 93274; excluding employees already represented by a labor organization, confidential employees, office clerical employees, guards, and supervisors as defined by the Act.","","","",2,"","Teamsters Local 517","Included: Street Utility worker, Road Maintenance.
 
-Excluded: All represented employees, supervisors and guards as defined by the NLRA.",NA,36.133527,-119.299856,"Tulare, CA 93274",1,"place","TIGER/Line® from the US Census Bureau","Tulare","Tulare County","CA","93274","US",1,35.7962505934138,-119.563768675902,NA,NA
+Excluded: All represented employees, supervisors and guards as defined by the NLRA.",2,36.133527,-119.299856,"Tulare, CA 93274",1,"place","TIGER/Line® from the US Census Bureau","Tulare","Tulare County","CA","93274","US",1,35.7962505934138,-119.563768675902,NA,NA
 "32-RC-400423","Lockheed Martin","Region 32, Oakland, California","Open","12/02/2026","","","Lemoore","CA","","","","",NA,NA,"International Association of Machinists and Aerospace Workers, District 725",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",13,"","","Included: All full-time Industrial Security Representatives, Security Administrators,
 and Security Generalists.
 
@@ -4348,6 +4330,9 @@ Excluded: All other employees, managers, confidential employees, office clerical
 "32-RC-401229","Buttonwillow Warehouse Company","Region 32, Oakland, California","Open","12/11/2026","","","Kerman","CA","","","","",NA,NA,"Teamsters Local 431",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",7,"","","Included: All regular part-time and full-time Driver, Service Technicians, Warehouse employees,
 
 Excluded: All other employees, including managers, guards, and supervisors as defined by the Act",NA,36.72356,-120.05988,"Kerman, CA 93630",1,"place","TIGER/Line® from the US Census Bureau","Kerman","Fresno County","CA","93630","US",1,36.6963788379668,-119.847643695698,NA,NA
+"32-RC-401421","J.R. Simplot Company, LLC","Region 32, Oakland, California","Open","12/15/2026","","","Parlier","CA","","","","",NA,NA,"Teamsters Local 431",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",9,"","","Included: All full-time and regular part-time drivers, service technicians, warehouse employees.
+
+Excluded: All other employees, office clerical employees, guards, and supervisors as defined by the Act.",NA,36.61162,-119.52707,"Parlier, CA 93648",1,"place","TIGER/Line® from the US Census Bureau","Parlier","Fresno County","CA","93648","US",1,36.8661120824002,-119.867269102648,NA,NA
 "32-RC-401781","MTM Transit, LLC","Region 32, Oakland, California","Open","12/18/2026","","","Tracy","CA","","","","",NA,NA,"Teamsters Local 439",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",20,"","","Included: All full-time and regular part-time Dispatchers, Customer Service Reps., Maintenance, Road Supervisors.
 
 Excluded: All other employees, including managers, guards, and supervisors as defined by the Act.",NA,37.737191,-121.433384,"Tracy, CA 95376",1,"place","TIGER/Line® from the US Census Bureau","Tracy","San Joaquin County","CA","95376","US",1,37.5732676007099,-121.482391904483,NA,NA
@@ -4437,60 +4422,42 @@ All other employees, including but not limited to confidential employees, manage
 "32-RM-400939","California Waste Solutions, Inc.","Region 32, Oakland, California","Open","12/09/2026","","","San Jose","CA","","","","",NA,NA,"Sanitary Truck Drivers and Helpers Teamsters Local 350",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",1,"","","Included: Union claims is is workers in the payroll finance department and employer disputes this description as too vague and ambigous. 
 
 Excluded: Management, statutory supervisors, and confidential employees.",NA,37.346608,-121.909871,"San Jose, CA 95110",1,"place","TIGER/Line® from the US Census Bureau","San Jose","Santa Clara County","CA","95110","US",1,36.9734200333552,-121.801005848585,NA,NA
-"01-RC-401284","DO & CO Boston, Inc.","Region 01, Boston, Massachusetts","Open","12/15/2026","","","Boston","MA","","","","",NA,NA,"UNITED FOOD AND COMMERCIAL WORKERS INTERNATIONAL UNION, LOCAL 1445",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",55,"","","Included: All full-time and regular part-time drivers at the Employer’s facility in Boston, Massachusetts, 
-including CDL and non-CDL drivers. 
-Excluded: Managerial employees, and guards, professional employees, and supervisors within the 
-meaning of the Act.",NA,42.354318,-71.073449,"Boston, MA 02106",1,"place","TIGER/Line® from the US Census Bureau","Boston","Suffolk County","MA","02106","US",1,42.5228122895081,-71.0684183724047,NA,NA
-"01-RC-401918","Saint Francis Hospital / Trinity Health of New England","Region 01, Boston, Massachusetts","Open","12/22/2026","","","Hartford","CT","","","","",NA,NA,"California Nurses Association/National Nurses Organizing Committee (NNOC) and Massachusetts Nurses Association (MNA)",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",950,"","","Included: All full time, part time, and per diem registered nurses who are employed by St Francis Hospital at their 114 Woodland St, Hartford, CT 06105 location. Excluded: All supervisors, managers and other employees as defined by the act.",NA,41.791776,-72.718832,"Hartford, CT 06102",1,"place","TIGER/Line® from the US Census Bureau","Hartford","Capitol Planning Region","CT","06102","US",1,41.7872072299378,-72.8329675528962,NA,NA
-"03-RC-401314","Montshire Museum of Science, Inc.","Region 03, Buffalo, New York","Open","12/14/2026","","","Norwich","VT","","","","",NA,NA,"American Federation of State, County and Municipal Employees, Council 93, AFL-CIO",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",13,"","","List of Positions To Be Included In Bargaining Unit:
-•  PR Manager (1x);
-•  Lead Visitor Services Associate (1x);
-•  Administrative Coordinator (1x);
-•  Museum Store Manager (1x);
-•  Visitor Services Associate (2x);
-•  Visitor Services Associate / Event Coordinator (1x);
-•  Climate and Environmental Education Program Manager (1x);
-•  Science Educator & Lead Explainer (1x);
-•  Exhibit Technician (1x);
-•  Advancement & Membership Coordinator (1x);
-•  Facilities Technician (1x);
-•  Facilities Project Manager (1x)",NA,43.717918,-72.3612,"Norwich, VT 05055",1,"place","TIGER/Line® from the US Census Bureau","Norwich","Windsor County","VT","05055","US",1,43.8316494515654,-72.4623813969817,NA,NA
-"04-RC-401859","EMD Electronics","Region 04, Philadelphia, Pennsylvania","Open","12/22/2026","","","Tamaqua","PA","","","","",NA,NA,"International Brotherhood of Teamsters, Local Union No. 401",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",120,"","","INCLUDED: All full-time and part-time production, maintenance, and utility employees @ facility.
+"01-RC-401996","Rhode Island Nurses Institute Middle College Charter School (RINI)","Region 01, Boston, Massachusetts","Open","12/23/2026","","","Providence","RI","","","","",NA,NA,"NATIONAL EDUCATION ASSOCIATION RHODE ISLAND",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",42,"","","Included:
+Certified Teachers
+Excluded:
+Supervisors, administrators, confidential employees, non-certified staff, and guards.",NA,41.81835,-71.424851,"Providence, RI 02902",1,"place","TIGER/Line® from the US Census Bureau","Providence","Providence County","RI","02902","US",1,41.848731177552,-71.4954268782569,NA,NA
+"07-RC-401406","Michigan Educational Transportation Service Inc.","Region 07, Detroit, Michigan","Open","12/11/2026","","","Monroe","MI","","","","",NA,NA,"Local 283, International Brotherhood of Teamsters (IBT)",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",51,"","","Included: Drivers and Monitors 
 
-EXCLUDED: All office, clerical, professional, guards and supervisors.",NA,40.79849,-75.937836,"Tamaqua, PA 18252",1,"place","TIGER/Line® from the US Census Bureau","Tamaqua","Schuylkill County","PA","18252","US",1,40.7258773022757,-75.4665881758582,NA,NA
-"08-RC-401890","Pearlview SNF Opco LLC d/b/a Homestead","Region 08, Cleveland, Ohio","Open","12/21/2026","","","Brunswick","OH","","","","",NA,NA,"Service Employees International Union",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",7,"","","Included:  All Fulltime, Part-time, and PRN LPN's employed by the Employer at its 4426 Homestead Dr., Brunswick, Ohio, facility.
+Excluded: all management,clerical staff and supervisory",NA,41.907196,-83.472457,"Monroe, MI 48161",1,"place","TIGER/Line® from the US Census Bureau","Monroe","Monroe County","MI","48161","US",1,41.8139210585649,-83.2652169728573,NA,NA
+"09-RM-402038","CINCINNATI ANIMAL CARE HUMANE SOCIETY","Region 09, Cincinnati, Ohio","Open","12/22/2026","","","Cincinnati","OH","","","","",NA,NA,"The Ohio Patrolmen's Benevolent Association",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",23,"","","Included:  All Deputy Dog Wardens (classification I), Deputy Dog Wardens (classification II), Humane Agents, Cruelty Investigators, and Field Resource Officers employed by the Cincinnati Animal CARE Humane Society at its facilities on 3949 Colerain Avenue, Cincinnati, OH 45223 and 4210 Dana Avenue, Cincinnati, OH 45223.
 
-Excluded: All other employees, office clerical employees, guards and supervisors as defined in the Act.
-",NA,41.23811,-81.8418,"Brunswick, OH 44212",1,"place","TIGER/Line® from the US Census Bureau","Brunswick","Medina County","OH","44212","US",1,41.324940496788,-81.9059844286583,NA,NA
-"10-RD-401297","Wells Fargo Bank, N.A.","Region 10, Atlanta, Georgia","Open","12/14/2026","12/22/2026","Withdrawal Non-adjusted","Cartersville","GA","","","","",NA,NA,"Wells Fargo Workers United, affiliated with Communications Workers of America, AFL-CIO, CLC",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",11,"","","Included: All full-time and regular part-time Tellers, Personal Bankers, Relationship Bankers, and Premier Bankers.
+Excluded:  All other employees, office clerical employees, professional employees, managerial employees, and supervisors under the Act.",NA,39.166759,-84.53822,"Cincinnati, OH 45201",1,"place","TIGER/Line® from the US Census Bureau","Cincinnati","Hamilton County","OH","45201","US",1,39.5679599894941,-84.8692730064627,NA,NA
+"14-RC-401980","KMIZ","Region 14, Saint Louis, Missouri","Open","12/22/2026","","","Columbia","MO","","","","",NA,NA,"United Media Guild, TNG-CWA Local 36047",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",8,"","","Included: full-time and part-time Production Assistants.
 
-Excluded: All other employees, Branch Managers, Operations Managers, Service Managers, Financial Advisors.",NA,34.200787,-84.847108,"Cartersville, GA 30120",1,"place","TIGER/Line® from the US Census Bureau","Cartersville","Bartow County","GA","30120","US",1,33.9461478610667,-84.6258766169613,NA,NA
-"13-RC-401937","National DCP, LLC","Region 13, Chicago, Illinois","Open","12/22/2026","","","Lockport","IL","","","","",NA,NA,"Teamsters Local Union No. 705",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",40,"","","Included:  All full-time & part-time warehouse workers, warehouse associates, order selectors, put away workers, specialized equipment workers, forklift operators, dry select, leads, loaders, reach truck driver and maintenance workers.
+Excluded: All other employees, guards, and supervisors as defined in the National Labor Relations Act.",NA,38.894165,-92.274145,"Columbia, MO 65201",1,"place","TIGER/Line® from the US Census Bureau","Columbia","Boone County","MO","65201","US",1,39.0763741927752,-92.2482166726519,NA,NA
+"16-RC-401515","SAFB Main Exchange Barbershop","Region 16, Fort Worth, Texas","Open","12/16/2026","","","Sheppard Afb","TX","","","","",NA,NA,"UFCW Local 1000",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",10,"","","Included: All full-time and regular part-time barbershop employees employed At SAFB Barbershop at its main barbershop location, 220 Community Center Drive, Bldg 239, Sheppard AFB, TX 76311, and its mini mall barbershop location, 740 Avenue H, Sheppard AFB, TX 76311. Excluded: All Managers, supervisors, guards, and professional employees as defined by the act",NA,33.969524,-98.509016,"Sheppard AFB, TX 76311",1,"place","TIGER/Line® from the US Census Bureau","Sheppard AFB","Wichita County","TX","76311","US",1,34.3593387854488,-98.2149935004163,NA,NA
+"16-RC-401982","Dallas Comedy Club","Region 16, Fort Worth, Texas","Open","12/22/2026","","","Dallas","TX","","","","",NA,NA,"Dallas Comedy Club Workers Council",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",30,"","","Included: All full and part time bartenders, box office staff, service, audio technicians, kitchen staff, and security staff.
 
-Excluded:  Managers and clerical employees, sales personnel, professional employees, supervisors and security guards as defined by the National Labor Relations Act.",NA,41.58948,-88.05784,"Lockport, IL 60441",1,"place","TIGER/Line® from the US Census Bureau","Lockport","Will County","IL","60441","US",1,42.0785159721612,-88.4922179571354,NA,NA
-"15-RC-401905","Starbucks Corporation","Region 15, New Orleans, Louisiana","Open","12/21/2026","","","Lafayette","LA","","","","",NA,NA,"Workers United a/w SEIU",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",20,"","","Included:
-All full-time and regular part-time baristas and shift supervisors
+Excluded: Supervisors, managers, bookers, creative staff (ie. comedians, teachers).",NA,32.781179,-96.790329,"Dallas, TX 75201",1,"place","TIGER/Line® from the US Census Bureau","Dallas","Dallas County","TX","75201","US",1,33.176082459819,-96.8485545206537,NA,NA
+"18-RC-401458","Unity Family Healthcare d/b/a CHI St. Joseph’s Health","Region 18, Minneapolis, Minnesota","Open","12/16/2026","","","Park Rapids","MN","","","","",NA,NA,"Minnesota Nurses Association",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",1,"","","Included:  All fulltime, regular parttime, per diem, and casual RN's in the Discharge Planner Unit employed at CHI St. Joseph's Health, to be added to the existing RN Bargaining unit.
 
-Excluded: Store Mgrs., office clericals, guards and supervisors as defined by Act,",NA,30.24171,-91.991044,"Lafayette, LA 70501",1,"place","TIGER/Line® from the US Census Bureau","Lafayette","Lafayette Parish","LA","70501","US",1,30.0430680844272,-91.9746419479831,NA,NA
-"18-RD-401927","Mayo Health Systems","Region 18, Minneapolis, Minnesota","Open","12/18/2026","","","Mankato","MN","","","","",NA,NA,"IUOE, Local 70",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",104,"","","Included: All regular full-time and part-time Biomedical Technician employees.
+Excluded:  All supervisory, managerial employees, confidential employees, and guards as defined by the act, and all other employees not listed above.",NA,46.984699,-95.09935,"Park Rapids, MN 56470",1,"place","TIGER/Line® from the US Census Bureau","Park Rapids","Hubbard County","MN","56470","US",1,46.7503890854781,-94.9951921377465,NA,NA
+"18-RC-402043","Echo Tap & Grill","Region 18, Minneapolis, Minnesota","Open","12/23/2026","","","Madison","WI","","","","",NA,NA,"United Food and Commercial Workers Union, Local 1473",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",24,"","","included",NA,43.060926,-88.230636,"Madison, WI 53702",1,"place","TIGER/Line® from the US Census Bureau","Madison","Waukesha County","WI","53702","US",1,42.7340792670092,-87.8106408343372,NA,NA
+"18-RD-402016","Sioux City Engineering","Region 18, Minneapolis, Minnesota","Open","12/21/2026","","","Sioux City","IA","","","","",NA,NA,"Local 948",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",8,"","","Included: Paving
 
-Excluded: Maintenance Engineers, Operating Engineers, administrative personnel, supervisory employees. students and all other employees of Mayo Clinic Health System in Mankato",NA,44.128325,-93.978863,"Mankato, MN 56001",1,"place","TIGER/Line® from the US Census Bureau","Mankato","Blue Earth County","MN","56001","US",1,44.541803620816,-94.2202244192046,NA,NA
-"19-RC-401438","Nisga'a Tek, LLC","Region 19, Seattle, Washington","Open","12/15/2026","","","Fairchild AFB","WA","","","","",NA,NA,"International Association of Machinists and Aerospace Workers, District 160",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",16,"","","Included:  
+Excluded: all other workers
+",NA,42.494745,-96.399356,"Sioux City, IA 51101",1,"place","TIGER/Line® from the US Census Bureau","Sioux City","Woodbury County","IA","51101","US",1,42.9405194644023,-95.9462598097654,NA,NA
+"19-RC-402004","Tabor Bread Bakehouse","Region 19, Seattle, Washington","Open","12/22/2026","","","Portland","OR","","","","",NA,NA,"BCTGM Local 114",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",27,"","","Included: Front of House, Back of House, Bakery Production, Cafe Staff and Dishwashers.
 
-All full-time and regular part-time Standardizations Evaluations Specialists, Operations Training Specialists, Aircrew Schedulers, Aircrew Scheduler Leads, and Administrative Assistants employed by Nisga'a Tek, LLC at their Fairchild AFB, WA operation.
+Excluded: Management.
+",NA,45.507856,-122.690794,"Portland, OR 97201",1,"place","TIGER/Line® from the US Census Bureau","Portland","Multnomah County","OR","97201","US",1,46.000931073231,-122.815328345465,NA,NA
+"28-RC-401320","Veolia Water North America-West, LLC","Region 28, Phoenix, Arizona","Open","12/11/2026","","","Sierra Vista","AZ","","","","",NA,NA,"International Brotherhood of Electrical Workers Union, Local 570",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",8,"","","Included:
+Operations and Maintenance Technician 1
 
 Excluded:
+All office clerical employees, guards and supervisors as defined in the Act.",NA,31.571011,-110.170235,"Sierra Vista, AZ 85635",1,"place","TIGER/Line® from the US Census Bureau","Sierra Vista","Cochise County","AZ","85635","US",1,31.6405875384007,-110.467955388742,NA,NA
+"31-RC-402040","Just Tires","Region 31, Los Angeles, California","Open","12/23/2026","","","North Hollywood","CA","","","","",NA,NA,"Teamsters Automotive, Industrial Theme Park, Service Sector and Allied Workers Local No. 495",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",4,"","","Included: All full-time and regular part-time mechanics.
 
-All other employees as defined in the Act.  Administrative Assistants should be included in the unit due to the nature of the work they perform.",NA,47.633161,-117.654603,"Fairchild AFB, WA 99011",1,"place","TIGER/Line® from the US Census Bureau","Fairchild AFB","Spokane County","WA","99011","US",1,47.7130755014025,-117.523811823657,NA,NA
-"21-RC-401896","ClarkWestern Dietrich Building Systems LLC","Region 21, Los Angeles, California","Open","12/21/2026","","","Riverside","CA","","","","",NA,NA,"United Steel, Paper and Forestry, Rubber, Manufacturing, Energy, Allied Industrial and Service Workers International Union, AFl-CIO, CLC",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",100,"","","Included: All full and regular part time production, shipping, receiving and maintenance employees at the Company’s Riverside, California location. 
+Excluded: Standard exclusions.
 
-Excluded: Excluding all other employees, including all temporary employees, managerial employees, office clerical, guards and supervisors as defined by the Act.",NA,33.99504,-117.373184,"Riverside, CA 92501",1,"place","TIGER/Line® from the US Census Bureau","Riverside","Riverside County","CA","92501","US",1,34.0906766579048,-117.336016850404,NA,NA
-"21-RC-401952","BeneSys Inc.","Region 21, Los Angeles, California","Open","12/22/2026","","","San Diego","CA","","","","",NA,NA,"Teamsters, Chauffeurs, Warehousemen & Helpers Local Union No. 542, International Brotherhood of Teamsters",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",6,"","","Included:  All Full Time and part Time, Office Clerical staff
-
-Excluded:  All other employees, and Supervisors and Managers",NA,32.724103,-117.170912,"San Diego, CA 92101",1,"place","TIGER/Line® from the US Census Bureau","San Diego","San Diego County","CA","92101","US",1,32.4647174216657,-116.846684560062,NA,NA
-"22-RC-401221","Bridgewater Resources, Inc. d/b/a Interstate Waste Services","Region 22, Newark, New Jersey","Open","12/11/2026","","","Teaneck","NJ","","","","",NA,NA,"International Brotherhood of Teamsters, Local 125",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",10,"","","INCLUDED:  All full time and regular part time drivers, operators, mechanics, welders
-
-EXCLUDED:  All other employees under the Act.",NA,40.890317,-74.011478,"Teaneck, NJ 07666",1,"place","TIGER/Line® from the US Census Bureau","Teaneck","Bergen County","NJ","07666","US",1,40.9035159393849,-73.6360463401357,NA,NA
-"32-RC-401421","J.R. Simplot Company, LLC","Region 32, Oakland, California","Open","12/15/2026","","","Parlier","CA","","","","",NA,NA,"Teamsters Local 431",NA,"",NA,"",NA,NA,NA,"",NA,"","","","","","",9,"","","Included: All full-time and regular part-time drivers, service technicians, warehouse employees.
-
-Excluded: All other employees, office clerical employees, guards, and supervisors as defined by the Act.",NA,36.61162,-119.52707,"Parlier, CA 93648",1,"place","TIGER/Line® from the US Census Bureau","Parlier","Fresno County","CA","93648","US",1,36.8661120824002,-119.867269102648,NA,NA
+",NA,34.1692,-118.372498,"North Hollywood, CA 91601",1,"place","TIGER/Line® from the US Census Bureau","North Hollywood","Los Angeles County","CA","91601","US",1,34.3733152166203,-118.594157203758,NA,NA
